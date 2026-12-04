@@ -1,0 +1,56 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Palette de base (primitives). Ne pas utiliser directement dans les apps : passer par les couleurs sémantiques (semantic.json).",
+    "white": { "$value": "#FFFFFF" },
+    "black": { "$value": "#000000" },
+    "brand": {
+      "orange": { "$value": "#E15C12", "$description": "Orange CFDT des interfaces (en-têtes, boutons, accents)." },
+      "orange-dark": { "$value": "#C04E0F", "$description": "Orange foncé : survol, texte orange sur fond blanc (contraste AA)." },
+      "orange-light": { "$value": "#F4A261", "$description": "Orange clair : fonds d'accent, graphiques." },
+      "logo": { "$value": "#E7591C", "$description": "Orange exact du logo (favicon des deux apps). Réservé au logo." }
+    },
+    "neutral": {
+      "$description": "Gris froids, repris du socle des pages interactives du site (encre, gris, trait, fond).",
+      "50": { "$value": "#F5F6F8" },
+      "100": { "$value": "#F2F4F7" },
+      "150": { "$value": "#EEF0F3" },
+      "200": { "$value": "#E3E6EB" },
+      "300": { "$value": "#D5DAE1" },
+      "400": { "$value": "#A9B4C1" },
+      "500": { "$value": "#8C95A1" },
+      "600": { "$value": "#5B6370" },
+      "700": { "$value": "#3D434B" },
+      "800": { "$value": "#2B313A" },
+      "900": { "$value": "#14171C" }
+    },
+    "blue": {
+      "100": { "$value": "#E8EFFA" },
+      "600": { "$value": "#1F5FBF" },
+      "700": { "$value": "#1F4FB0" },
+      "800": { "$value": "#143D9A" }
+    },
+    "green": {
+      "100": { "$value": "#E7F3EE" },
+      "600": { "$value": "#16A34A" },
+      "700": { "$value": "#2E7D62" }
+    },
+    "yellow": {
+      "100": { "$value": "#FDEBC8" },
+      "600": { "$value": "#CA8A04" },
+      "700": { "$value": "#B8891A" },
+      "900": { "$value": "#7A4B00" }
+    },
+    "red": {
+      "100": { "$value": "#FBE9EB" },
+      "600": { "$value": "#DC2626" },
+      "700": { "$value": "#C8102E" }
+    },
+    "alpha": {
+      "orange-6": { "$value": "#E15C120F", "$description": "Orange à 6 % (fond teinté)." },
+      "orange-25": { "$value": "#E15C1240", "$description": "Orange à 25 % (bordure teintée)." },
+      "black-45": { "$value": "#00000073" },
+      "white-8": { "$value": "#FFFFFF14" }
+    }
+  }
+}

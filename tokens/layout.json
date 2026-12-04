@@ -1,0 +1,57 @@
+{
+  "space": {
+    "$type": "dimension",
+    "xs": { "$value": { "value": 0.25, "unit": "rem" } },
+    "sm": { "$value": { "value": 0.5, "unit": "rem" } },
+    "md": { "$value": { "value": 1, "unit": "rem" } },
+    "lg": { "$value": { "value": 1.5, "unit": "rem" } },
+    "xl": { "$value": { "value": 2, "unit": "rem" } },
+    "2xl": { "$value": { "value": 3, "unit": "rem" } }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": { "$value": { "value": 0, "unit": "px" }, "$description": "Blocs et champs du simulateur (angles droits)." },
+    "sm": { "$value": { "value": 6, "unit": "px" } },
+    "md": { "$value": { "value": 8, "unit": "px" }, "$description": "Fenêtres modales." },
+    "lg": { "$value": { "value": 10, "unit": "px" }, "$description": "Cartes et bulles des pages interactives." },
+    "pill": { "$value": { "value": 999, "unit": "px" }, "$description": "Badges." }
+  },
+  "border": {
+    "width": {
+      "$type": "dimension",
+      "default": { "$value": { "value": 1, "unit": "px" } },
+      "strong": { "$value": { "value": 2, "unit": "px" } }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "modal": {
+      "$value": { "color": "#0000002E", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 8, "unit": "px" }, "blur": { "value": 32, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }
+    },
+    "tooltip": {
+      "$value": { "color": "#00000047", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 6, "unit": "px" }, "blur": { "value": 20, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }
+    },
+    "popover": {
+      "$value": { "color": "#14171C40", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 10, "unit": "px" }, "blur": { "value": 24, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }
+    }
+  },
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "fast": { "$value": { "value": 120, "unit": "ms" } },
+      "normal": { "$value": { "value": 200, "unit": "ms" } },
+      "slow": { "$value": { "value": 650, "unit": "ms" }, "$description": "Grandes transitions de mise en page (article pleine largeur)." }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "standard": { "$value": [0.25, 0.1, 0.25, 1], "$description": "Équivalent du mot-clé CSS « ease »." },
+      "emphasized": { "$value": [0.22, 1, 0.36, 1] }
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "target": { "$value": { "value": 44, "unit": "px" }, "$description": "Taille minimale d'une cible tactile." },
+    "content-max": { "$value": { "value": 54, "unit": "rem" }, "$description": "Largeur de la colonne de lecture." },
+    "breakpoint-mobile": { "$value": { "value": 56, "unit": "rem" }, "$description": "Bascule mobile, alignée sur hugo-book." }
+  }
+}

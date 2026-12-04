@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.woff2 binary
+dist/** linguist-generated=true
+docs/ecarts.md linguist-generated=true

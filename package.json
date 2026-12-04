@@ -1,0 +1,50 @@
+{
+  "name": "@ksa-syndic/charte",
+  "version": "1.0.0",
+  "description": "Charte graphique commune des outils de la section syndicale (site cfdt-kuhn, simulateur CCNM) : design tokens livrés en CSS, SCSS, JS, JSON et thème Office.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./css": "./dist/css/charte.css",
+    "./css/*": "./dist/css/*",
+    "./scss": "./dist/scss/_tokens.scss",
+    "./json": "./dist/json/tokens.json",
+    "./office": "./dist/office/theme.json",
+    "./office/theme.xml": "./dist/office/theme.xml",
+    "./fonts/*": "./fonts/*",
+    "./tokens/*": "./tokens/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "fonts",
+    "tokens"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "build": "node build/build.mjs",
+    "test": "node build/build.mjs && node --test test/charte.test.mjs",
+    "check": "node build/build.mjs && git diff --exit-code -- dist docs/ecarts.md"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KSA-Syndic/charte.git"
+  },
+  "keywords": [
+    "design-tokens",
+    "charte-graphique",
+    "cfdt"
+  ]
+}

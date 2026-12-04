@@ -1,0 +1,24 @@
+/* @ksa-syndic/charte 1.0.0 : compatibilité Pages interactives du site (static/interactifs/_commun/base.css). Fichier généré par build/build.mjs, ne pas modifier.
+   Garde les noms de variables de l'app (static/interactifs/_commun/base.css) et les fait pointer vers la charte.
+   À charger après les styles de l'app. Écarts avec les valeurs d'avant : docs/ecarts.md */
+:root {
+  --encre: var(--charte-color-neutral-900, #14171C);
+  --encre-2: var(--charte-color-neutral-800, #2B313A);
+  --gris: var(--charte-color-neutral-600, #5B6370);
+  --gris-clair: var(--charte-color-neutral-500, #8C95A1);
+  --trait: var(--charte-color-neutral-200, #E3E6EB);
+  --trait-2: var(--charte-color-neutral-150, #EEF0F3);
+  --fond: var(--charte-color-white, #FFFFFF);
+  --fond-2: var(--charte-color-neutral-50, #F5F6F8);
+  --fond-3: var(--charte-color-neutral-100, #F2F4F7);
+  --rouge: var(--charte-color-red-700, #C8102E);
+  --bleu: var(--charte-color-blue-600, #1F5FBF);
+  --lien: var(--charte-color-link, #1F4FB0);
+  --estimation-fond: var(--charte-color-warning-subtle, #FDEBC8);
+  --estimation-texte: var(--charte-color-warning-text, #7A4B00);
+  --police: var(--charte-font-family-body, "Inter", system-ui, -apple-system, "Segoe UI", "Roboto", sans-serif);
+  --police-titre: var(--charte-font-family-heading, "Inter Tight", "Inter", system-ui, sans-serif);
+  --police-mono: var(--charte-font-family-mono, "IBM Plex Mono", ui-monospace, monospace);
+  --rayon: var(--charte-radius-lg, 10px);
+  --cible: var(--charte-size-target, 44px);
+}

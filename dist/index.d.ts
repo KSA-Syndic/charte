@@ -1,0 +1,337 @@
+// @ksa-syndic/charte 1.0.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+export type TokenPath =
+  | "color.white"
+  | "color.black"
+  | "color.brand.orange"
+  | "color.brand.orange-dark"
+  | "color.brand.orange-light"
+  | "color.brand.logo"
+  | "color.neutral.50"
+  | "color.neutral.100"
+  | "color.neutral.150"
+  | "color.neutral.200"
+  | "color.neutral.300"
+  | "color.neutral.400"
+  | "color.neutral.500"
+  | "color.neutral.600"
+  | "color.neutral.700"
+  | "color.neutral.800"
+  | "color.neutral.900"
+  | "color.blue.100"
+  | "color.blue.600"
+  | "color.blue.700"
+  | "color.blue.800"
+  | "color.green.100"
+  | "color.green.600"
+  | "color.green.700"
+  | "color.yellow.100"
+  | "color.yellow.600"
+  | "color.yellow.700"
+  | "color.yellow.900"
+  | "color.red.100"
+  | "color.red.600"
+  | "color.red.700"
+  | "color.alpha.orange-6"
+  | "color.alpha.orange-25"
+  | "color.alpha.black-45"
+  | "color.alpha.white-8"
+  | "color.text.default"
+  | "color.text.muted"
+  | "color.text.subtle"
+  | "color.text.inverse"
+  | "color.text.on-primary"
+  | "color.background.default"
+  | "color.background.subtle"
+  | "color.background.muted"
+  | "color.background.inverse"
+  | "color.border.default"
+  | "color.border.subtle"
+  | "color.border.strong"
+  | "color.border.inverse"
+  | "color.primary.default"
+  | "color.primary.strong"
+  | "color.primary.soft"
+  | "color.primary.tint"
+  | "color.primary.border"
+  | "color.link.default"
+  | "color.link.hover"
+  | "color.focus"
+  | "color.success.default"
+  | "color.success.text"
+  | "color.success.subtle"
+  | "color.warning.default"
+  | "color.warning.text"
+  | "color.warning.subtle"
+  | "color.danger.default"
+  | "color.danger.text"
+  | "color.danger.subtle"
+  | "color.info.default"
+  | "color.info.text"
+  | "color.info.subtle"
+  | "color.overlay.backdrop"
+  | "color.chart.1"
+  | "color.chart.2"
+  | "color.chart.3"
+  | "color.chart.4"
+  | "color.chart.5"
+  | "color.chart.6"
+  | "space.xs"
+  | "space.sm"
+  | "space.md"
+  | "space.lg"
+  | "space.xl"
+  | "space.2xl"
+  | "radius.none"
+  | "radius.sm"
+  | "radius.md"
+  | "radius.lg"
+  | "radius.pill"
+  | "border.width.default"
+  | "border.width.strong"
+  | "shadow.modal"
+  | "shadow.tooltip"
+  | "shadow.popover"
+  | "motion.duration.fast"
+  | "motion.duration.normal"
+  | "motion.duration.slow"
+  | "motion.easing.standard"
+  | "motion.easing.emphasized"
+  | "size.target"
+  | "size.content-max"
+  | "size.breakpoint-mobile"
+  | "font.family.body"
+  | "font.family.heading"
+  | "font.family.mono"
+  | "font.weight.regular"
+  | "font.weight.medium"
+  | "font.weight.semibold"
+  | "font.weight.bold"
+  | "font.size.xs"
+  | "font.size.sm"
+  | "font.size.md"
+  | "font.size.lg"
+  | "font.size.xl"
+  | "font.size.2xl"
+  | "font.size.3xl"
+  | "font.line-height.tight"
+  | "font.line-height.normal"
+  | "font.line-height.relaxed";
+export type Rgb = [number, number, number];
+export interface OfficeFont { family: string; office: string; stack: string }
+export interface OfficeTheme {
+  name: string;
+  version: string;
+  /** Couleurs du thème Office (dk1, lt1, accent1…), en RRGGBB sans dièse. */
+  scheme: Record<'dk1' | 'lt1' | 'dk2' | 'lt2' | 'accent1' | 'accent2' | 'accent3' | 'accent4' | 'accent5' | 'accent6' | 'hlink' | 'folHlink', string>;
+  /** Toutes les couleurs, en RRGGBB opaque (transparence composée sur blanc). */
+  colors: Record<string, string>;
+  /** Toutes les couleurs, en [r, g, b] (jsPDF : doc.setTextColor(...rgb)). */
+  rgb: Record<string, Rgb>;
+  chart: string[];
+  fonts: Record<'heading' | 'body' | 'mono', OfficeFont>;
+  fontSizePt: Record<string, number>;
+}
+export declare const version: string;
+export declare const tokens: {
+  readonly color: {
+    readonly white: "#FFFFFF";
+    readonly black: "#000000";
+    readonly brand: {
+      readonly orange: "#E15C12";
+      readonly "orange-dark": "#C04E0F";
+      readonly "orange-light": "#F4A261";
+      readonly logo: "#E7591C";
+    };
+    readonly neutral: {
+      readonly "50": "#F5F6F8";
+      readonly "100": "#F2F4F7";
+      readonly "150": "#EEF0F3";
+      readonly "200": "#E3E6EB";
+      readonly "300": "#D5DAE1";
+      readonly "400": "#A9B4C1";
+      readonly "500": "#8C95A1";
+      readonly "600": "#5B6370";
+      readonly "700": "#3D434B";
+      readonly "800": "#2B313A";
+      readonly "900": "#14171C";
+    };
+    readonly blue: {
+      readonly "100": "#E8EFFA";
+      readonly "600": "#1F5FBF";
+      readonly "700": "#1F4FB0";
+      readonly "800": "#143D9A";
+    };
+    readonly green: {
+      readonly "100": "#E7F3EE";
+      readonly "600": "#16A34A";
+      readonly "700": "#2E7D62";
+    };
+    readonly yellow: {
+      readonly "100": "#FDEBC8";
+      readonly "600": "#CA8A04";
+      readonly "700": "#B8891A";
+      readonly "900": "#7A4B00";
+    };
+    readonly red: {
+      readonly "100": "#FBE9EB";
+      readonly "600": "#DC2626";
+      readonly "700": "#C8102E";
+    };
+    readonly alpha: {
+      readonly "orange-6": "rgba(225, 92, 18, 0.06)";
+      readonly "orange-25": "rgba(225, 92, 18, 0.25)";
+      readonly "black-45": "rgba(0, 0, 0, 0.45)";
+      readonly "white-8": "rgba(255, 255, 255, 0.08)";
+    };
+    readonly text: {
+      readonly default: "#14171C";
+      readonly muted: "#5B6370";
+      readonly subtle: "#8C95A1";
+      readonly inverse: "#FFFFFF";
+      readonly "on-primary": "#FFFFFF";
+    };
+    readonly background: {
+      readonly default: "#FFFFFF";
+      readonly subtle: "#F5F6F8";
+      readonly muted: "#F2F4F7";
+      readonly inverse: "#14171C";
+    };
+    readonly border: {
+      readonly default: "#E3E6EB";
+      readonly subtle: "#EEF0F3";
+      readonly strong: "#D5DAE1";
+      readonly inverse: "rgba(255, 255, 255, 0.08)";
+    };
+    readonly primary: {
+      readonly default: "#E15C12";
+      readonly strong: "#C04E0F";
+      readonly soft: "#F4A261";
+      readonly tint: "rgba(225, 92, 18, 0.06)";
+      readonly border: "rgba(225, 92, 18, 0.25)";
+    };
+    readonly link: {
+      readonly default: "#1F4FB0";
+      readonly hover: "#143D9A";
+    };
+    readonly focus: "#1F4FB0";
+    readonly success: {
+      readonly default: "#16A34A";
+      readonly text: "#2E7D62";
+      readonly subtle: "#E7F3EE";
+    };
+    readonly warning: {
+      readonly default: "#CA8A04";
+      readonly text: "#7A4B00";
+      readonly subtle: "#FDEBC8";
+    };
+    readonly danger: {
+      readonly default: "#DC2626";
+      readonly text: "#C8102E";
+      readonly subtle: "#FBE9EB";
+    };
+    readonly info: {
+      readonly default: "#1F5FBF";
+      readonly text: "#1F4FB0";
+      readonly subtle: "#E8EFFA";
+    };
+    readonly overlay: {
+      readonly backdrop: "rgba(0, 0, 0, 0.45)";
+    };
+    readonly chart: {
+      readonly "1": "#E15C12";
+      readonly "2": "#1F5FBF";
+      readonly "3": "#2E7D62";
+      readonly "4": "#C8102E";
+      readonly "5": "#B8891A";
+      readonly "6": "#5B6370";
+    };
+  };
+  readonly space: {
+    readonly xs: "0.25rem";
+    readonly sm: "0.5rem";
+    readonly md: "1rem";
+    readonly lg: "1.5rem";
+    readonly xl: "2rem";
+    readonly "2xl": "3rem";
+  };
+  readonly radius: {
+    readonly none: "0";
+    readonly sm: "6px";
+    readonly md: "8px";
+    readonly lg: "10px";
+    readonly pill: "999px";
+  };
+  readonly border: {
+    readonly width: {
+      readonly default: "1px";
+      readonly strong: "2px";
+    };
+  };
+  readonly shadow: {
+    readonly modal: "0 8px 32px rgba(0, 0, 0, 0.18)";
+    readonly tooltip: "0 6px 20px rgba(0, 0, 0, 0.28)";
+    readonly popover: "0 10px 24px rgba(20, 23, 28, 0.25)";
+  };
+  readonly motion: {
+    readonly duration: {
+      readonly fast: "120ms";
+      readonly normal: "200ms";
+      readonly slow: "650ms";
+    };
+    readonly easing: {
+      readonly standard: "cubic-bezier(0.25, 0.1, 0.25, 1)";
+      readonly emphasized: "cubic-bezier(0.22, 1, 0.36, 1)";
+    };
+  };
+  readonly size: {
+    readonly target: "44px";
+    readonly "content-max": "54rem";
+    readonly "breakpoint-mobile": "56rem";
+  };
+  readonly font: {
+    readonly family: {
+      readonly body: "\"Inter\", system-ui, -apple-system, \"Segoe UI\", \"Roboto\", sans-serif";
+      readonly heading: "\"Inter Tight\", \"Inter\", system-ui, sans-serif";
+      readonly mono: "\"IBM Plex Mono\", ui-monospace, monospace";
+    };
+    readonly weight: {
+      readonly regular: 400;
+      readonly medium: 500;
+      readonly semibold: 600;
+      readonly bold: 700;
+    };
+    readonly size: {
+      readonly xs: "0.75rem";
+      readonly sm: "0.875rem";
+      readonly md: "1rem";
+      readonly lg: "1.125rem";
+      readonly xl: "1.4rem";
+      readonly "2xl": "1.75rem";
+      readonly "3xl": "2.25rem";
+    };
+    readonly "line-height": {
+      readonly tight: 1.2;
+      readonly normal: 1.5;
+      readonly relaxed: 1.6;
+    };
+  };
+};
+export declare const flat: Readonly<Record<TokenPath, string | number>>;
+export declare const office: OfficeTheme;
+/** Couleurs des séries de graphiques, dans l'ordre. */
+export declare const chart: readonly string[];
+export declare const CSS_PREFIX: string;
+export declare function get(path: TokenPath): string | number;
+export declare function cssVarName(path: TokenPath | string): string;
+export declare function cssVar(path: TokenPath, withFallback?: boolean): string;
+export declare function parseColor(value: string): [number, number, number, number];
+export declare function toRgb(value: string, background?: string): Rgb;
+export declare function toOfficeHex(value: string, background?: string): string;
+export declare function luminance(value: string): number;
+export declare function contrast(a: string, b: string): number;
+declare const _default: {
+  version: typeof version; tokens: typeof tokens; flat: typeof flat; office: typeof office; chart: typeof chart;
+  get: typeof get; cssVar: typeof cssVar; cssVarName: typeof cssVarName; CSS_PREFIX: string; parseColor: typeof parseColor;
+  toRgb: typeof toRgb; toOfficeHex: typeof toOfficeHex; luminance: typeof luminance; contrast: typeof contrast;
+};
+export default _default;

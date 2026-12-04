@@ -1,0 +1,68 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "default": { "$value": "{color.neutral.900}", "$description": "Texte courant." },
+      "muted": { "$value": "{color.neutral.600}", "$description": "Texte secondaire (contraste AA)." },
+      "subtle": { "$value": "{color.neutral.500}", "$description": "Indications, éléments désactivés. Contraste insuffisant pour du texte courant." },
+      "inverse": { "$value": "{color.white}" },
+      "on-primary": { "$value": "{color.white}", "$description": "Texte sur fond orange : gras ou ≥ 18,66 px sur primary, toute taille sur primary.strong." }
+    },
+    "background": {
+      "default": { "$value": "{color.white}" },
+      "subtle": { "$value": "{color.neutral.50}" },
+      "muted": { "$value": "{color.neutral.100}" },
+      "inverse": { "$value": "{color.neutral.900}", "$description": "Bulles d'aide, infobulles." }
+    },
+    "border": {
+      "default": { "$value": "{color.neutral.200}" },
+      "subtle": { "$value": "{color.neutral.150}" },
+      "strong": { "$value": "{color.neutral.300}" },
+      "inverse": { "$value": "{color.alpha.white-8}", "$description": "Bordure sur fond sombre." }
+    },
+    "primary": {
+      "default": { "$value": "{color.brand.orange}" },
+      "strong": { "$value": "{color.brand.orange-dark}" },
+      "soft": { "$value": "{color.brand.orange-light}" },
+      "tint": { "$value": "{color.alpha.orange-6}" },
+      "border": { "$value": "{color.alpha.orange-25}" }
+    },
+    "link": {
+      "default": { "$value": "{color.blue.700}", "$description": "Liens hypertextes (bleu, contraste AA)." },
+      "hover": { "$value": "{color.blue.800}" }
+    },
+    "focus": { "$value": "{color.blue.700}", "$description": "Contour de focus clavier." },
+    "success": {
+      "default": { "$value": "{color.green.600}" },
+      "text": { "$value": "{color.green.700}" },
+      "subtle": { "$value": "{color.green.100}" }
+    },
+    "warning": {
+      "default": { "$value": "{color.yellow.600}" },
+      "text": { "$value": "{color.yellow.900}" },
+      "subtle": { "$value": "{color.yellow.100}", "$description": "Aussi le badge « estimation »." }
+    },
+    "danger": {
+      "default": { "$value": "{color.red.600}" },
+      "text": { "$value": "{color.red.700}" },
+      "subtle": { "$value": "{color.red.100}" }
+    },
+    "info": {
+      "default": { "$value": "{color.blue.600}" },
+      "text": { "$value": "{color.blue.700}" },
+      "subtle": { "$value": "{color.blue.100}" }
+    },
+    "overlay": {
+      "backdrop": { "$value": "{color.alpha.black-45}", "$description": "Voile derrière une fenêtre modale." }
+    },
+    "chart": {
+      "$description": "Ordre des séries dans les graphiques (Chart.js, SVG, pptx).",
+      "1": { "$value": "{color.brand.orange}" },
+      "2": { "$value": "{color.blue.600}" },
+      "3": { "$value": "{color.green.700}" },
+      "4": { "$value": "{color.red.700}" },
+      "5": { "$value": "{color.yellow.700}" },
+      "6": { "$value": "{color.neutral.600}" }
+    }
+  }
+}
