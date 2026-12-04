@@ -18,6 +18,10 @@ h1, h2, h3, h4 {
   line-height: var(--charte-font-line-height-tight);
 }
 
+button, input, select, textarea { font: inherit; color: inherit; }
+button, [role="button"], summary, label[for], select { cursor: pointer; }
+button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+
 a { color: var(--charte-color-link); }
 a:hover { color: var(--charte-color-link-hover); }
 
