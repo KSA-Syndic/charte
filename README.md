@@ -29,7 +29,7 @@ Deux niveaux :
 
 - les **primitives** (`color.brand.*`, `color.neutral.50` à `900`, `color.blue.*`…) : la palette brute ;
 - les **tokens sémantiques**, à utiliser dans les apps : `color.text.default`, `color.text.muted`,
-  `color.background.*`, `color.border.*`, `color.primary.*` (orange CFDT), `color.link.*`,
+  `color.background.*`, `color.border.*`, `color.primary.*` (orange CFDT), `color.link.*`, `color.nav.*` (menus),
   `color.success|warning|danger|info.*`, `color.chart.1` à `6`, `font.*`, `space.*`, `radius.*`,
   `shadow.*`, `motion.*`, `size.*`.
 
@@ -43,7 +43,9 @@ Règles d'accessibilité vérifiées par les tests (WCAG AA sur fond blanc) :
   `color.primary.default` (#E15C12) ne passe qu'en gras ou en grand texte ;
 - `color.text.subtle` (#8C95A1) n'est pas lisible pour du texte courant : indications et états
   désactivés seulement ;
-- les liens sont bleus (`color.link.default`, #1F4FB0), l'orange sert aux accents et aux boutons.
+- les liens sont bleus (`color.link.default`, #1F4FB0), l'orange sert aux accents et aux boutons ;
+- exception, les menus : liens couleur du texte (`color.nav.text`), rubrique en cours soulignée en
+  orange (`color.nav.active`).
 
 ## Installer
 

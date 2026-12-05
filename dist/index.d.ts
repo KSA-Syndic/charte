@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.0.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.1.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
 export type TokenPath =
   | "color.white"
   | "color.black"
@@ -56,6 +56,8 @@ export type TokenPath =
   | "color.link.default"
   | "color.link.hover"
   | "color.focus"
+  | "color.nav.text"
+  | "color.nav.active"
   | "color.success.default"
   | "color.success.text"
   | "color.success.subtle"
@@ -214,6 +216,10 @@ export declare const tokens: {
       readonly hover: "#143D9A";
     };
     readonly focus: "#1F4FB0";
+    readonly nav: {
+      readonly text: "#14171C";
+      readonly active: "#E15C12";
+    };
     readonly success: {
       readonly default: "#16A34A";
       readonly text: "#2E7D62";

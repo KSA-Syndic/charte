@@ -1,4 +1,4 @@
-/* @ksa-syndic/charte 1.0.0 : script pour <script src>, expose window.CharteSyndic. Fichier généré par build/build.mjs, ne pas modifier. */
+/* @ksa-syndic/charte 1.1.0 : script pour <script src>, expose window.CharteSyndic. Fichier généré par build/build.mjs, ne pas modifier. */
 (function (root) {
 'use strict';
 const CSS_PREFIX = '--charte-';
@@ -56,7 +56,7 @@ function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const version = "1.0.0";
+const version = "1.1.0";
 const flat = Object.freeze({
   "color.white": "#FFFFFF",
   "color.black": "#000000",
@@ -114,6 +114,8 @@ const flat = Object.freeze({
   "color.link.default": "#1F4FB0",
   "color.link.hover": "#143D9A",
   "color.focus": "#1F4FB0",
+  "color.nav.text": "#14171C",
+  "color.nav.active": "#E15C12",
   "color.success.default": "#16A34A",
   "color.success.text": "#2E7D62",
   "color.success.subtle": "#E7F3EE",
@@ -257,6 +259,10 @@ const tokens = {
       "hover": "#143D9A"
     },
     "focus": "#1F4FB0",
+    "nav": {
+      "text": "#14171C",
+      "active": "#E15C12"
+    },
     "success": {
       "default": "#16A34A",
       "text": "#2E7D62",
@@ -361,7 +367,7 @@ const tokens = {
 };
 const office = {
   "name": "Charte KSA Syndic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
@@ -433,6 +439,8 @@ const office = {
     "color.link.default": "1F4FB0",
     "color.link.hover": "143D9A",
     "color.focus": "1F4FB0",
+    "color.nav.text": "14171C",
+    "color.nav.active": "E15C12",
     "color.success.default": "16A34A",
     "color.success.text": "2E7D62",
     "color.success.subtle": "E7F3EE",
@@ -733,6 +741,16 @@ const office = {
       31,
       79,
       176
+    ],
+    "color.nav.text": [
+      20,
+      23,
+      28
+    ],
+    "color.nav.active": [
+      225,
+      92,
+      18
     ],
     "color.success.default": [
       22,

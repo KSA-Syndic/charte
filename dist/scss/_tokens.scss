@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.0.0 : variables SCSS. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.1.0 : variables SCSS. Fichier généré par build/build.mjs, ne pas modifier.
 $charte-color-white: #FFFFFF !default;
 $charte-color-black: #000000 !default;
 $charte-color-brand-orange: #E15C12 !default;
@@ -55,6 +55,8 @@ $charte-color-primary-border: rgba(225, 92, 18, 0.25) !default;
 $charte-color-link: #1F4FB0 !default;
 $charte-color-link-hover: #143D9A !default;
 $charte-color-focus: #1F4FB0 !default;
+$charte-color-nav-text: #14171C !default;
+$charte-color-nav-active: #E15C12 !default;
 $charte-color-success: #16A34A !default;
 $charte-color-success-text: #2E7D62 !default;
 $charte-color-success-subtle: #E7F3EE !default;
@@ -173,6 +175,8 @@ $charte-tokens: (
   "color.link.default": $charte-color-link,
   "color.link.hover": $charte-color-link-hover,
   "color.focus": $charte-color-focus,
+  "color.nav.text": $charte-color-nav-text,
+  "color.nav.active": $charte-color-nav-active,
   "color.success.default": $charte-color-success,
   "color.success.text": $charte-color-success-text,
   "color.success.subtle": $charte-color-success-subtle,

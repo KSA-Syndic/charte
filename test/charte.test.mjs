@@ -48,6 +48,9 @@ test('contrastes WCAG AA sur fond blanc', () => {
   assert.ok(esm.contrast(esm.get('color.text.on-primary'), esm.get('color.primary.default')) >= 3);
   assert.ok(esm.contrast(esm.get('color.text.on-primary'), esm.get('color.primary.strong')) >= 4.5);
   assert.ok(esm.contrast(esm.get('color.text.inverse'), esm.get('color.background.inverse')) >= 4.5);
+  // Menus : texte lisible, trait de la rubrique en cours visible (élément graphique, 3:1).
+  assert.ok(esm.contrast(esm.get('color.nav.text'), bg) >= 4.5);
+  assert.ok(esm.contrast(esm.get('color.nav.active'), bg) >= 3);
 });
 
 test('la couche interactifs reproduit exactement les valeurs actuelles du site', () => {

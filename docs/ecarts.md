@@ -1,6 +1,6 @@
 # Écarts entre les apps et la charte
 
-Généré par `npm run build` (version 1.0.0). Pour chaque couche de compatibilité, la valeur que l'app
+Généré par `npm run build` (version 1.1.0). Pour chaque couche de compatibilité, la valeur que l'app
 utilisait avant et celle que la charte lui donne. « nouvelle » : variable utilisée par l'app mais jamais définie.
 
 ## Simulateur CCNM (Classification_simulateur)

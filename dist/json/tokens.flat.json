@@ -55,6 +55,8 @@
   "color.link.default": "#1F4FB0",
   "color.link.hover": "#143D9A",
   "color.focus": "#1F4FB0",
+  "color.nav.text": "#14171C",
+  "color.nav.active": "#E15C12",
   "color.success.default": "#16A34A",
   "color.success.text": "#2E7D62",
   "color.success.subtle": "#E7F3EE",

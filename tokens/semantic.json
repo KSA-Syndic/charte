@@ -32,6 +32,10 @@
       "hover": { "$value": "{color.blue.800}" }
     },
     "focus": { "$value": "{color.blue.700}", "$description": "Contour de focus clavier." },
+    "nav": {
+      "text": { "$value": "{color.neutral.900}", "$description": "Liens d'une barre de menu (en-tête, pied de page) : couleur du texte, pas le bleu des liens du texte courant." },
+      "active": { "$value": "{color.brand.orange}", "$description": "Trait sous la rubrique en cours et survol d'un lien de menu (élément graphique : contraste 3:1)." }
+    },
     "success": {
       "default": { "$value": "{color.green.600}" },
       "text": { "$value": "{color.green.700}" },

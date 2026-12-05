@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 1.1.0 (2026-12-05)
+
+- Tokens de menu : `color.nav.text` (liens d'une barre de menu, couleur du texte et non le bleu des
+  liens) et `color.nav.active` (trait orange sous la rubrique en cours), pour l'en-tête du site
+  cfdt-kuhn. Contrastes vérifiés par les tests.
+
 ## 1.0.0 (2026-12-04)
 
 Première version, extraite du simulateur CCNM (`variables.css`) et du site cfdt-kuhn (thème
