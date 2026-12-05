@@ -1,5 +1,16 @@
 # Journal des versions
 
+## 1.3.1 (2026-12-06)
+
+- Cartes : abandon de l'ombre pleine décalée et du soulèvement en diagonale de la 1.3.0, peu lisibles.
+  Les cartes restent à angles droits, à plat avec un contour gris (`color.card.border` passe à
+  `neutral.200`). Au survol d'une carte cliquable : contour orangé (nouveau `color.card.border-hover`),
+  ombre douce (`shadow.card-hover` devient un alias de `shadow.popover`) et montée de 2 px
+  (`card.lift`). `shadow.card` n'a plus d'ombre ; `card.offset` (0) et `color.card.shadow` sont
+  obsolètes. `card.gap` passe à `space.md`.
+- Bouton principal sur l'orange officiel #E7591C (orange foncé #C04E0F au survol), comme cfdt.fr.
+  Texte blanc à 3,6:1 : conforme AA en gras de 18,7 px ou plus seulement.
+
 ## 1.3.0 (2026-12-06)
 
 Essentiels de la charte graphique CFDT (2013) et du site cfdt.fr.

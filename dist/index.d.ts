@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.3.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.3.1 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
 export type TokenPath =
   | "color.white"
   | "color.black"
@@ -88,6 +88,7 @@ export type TokenPath =
   | "color.card.background"
   | "color.card.text"
   | "color.card.border"
+  | "color.card.border-hover"
   | "color.card.shadow"
   | "color.card.peche.background"
   | "color.card.peche.text"
@@ -304,8 +305,8 @@ export declare const tokens: {
     };
     readonly button: {
       readonly primary: {
-        readonly background: "#C04E0F";
-        readonly hover: "#A3430D";
+        readonly background: "#E7591C";
+        readonly hover: "#C04E0F";
         readonly text: "#FFFFFF";
       };
       readonly secondary: {
@@ -319,7 +320,8 @@ export declare const tokens: {
     readonly card: {
       readonly background: "#FFFFFF";
       readonly text: "#14171C";
-      readonly border: "#D5DAE1";
+      readonly border: "#E3E6EB";
+      readonly "border-hover": "rgba(231, 89, 28, 0.25)";
       readonly shadow: "#3D434B";
       readonly peche: {
         readonly background: "#FBD6B9";
@@ -390,9 +392,9 @@ export declare const tokens: {
   };
   readonly card: {
     readonly padding: "1.5rem";
-    readonly gap: "1.5rem";
-    readonly offset: "8px";
-    readonly lift: "4px";
+    readonly gap: "1rem";
+    readonly offset: "0";
+    readonly lift: "2px";
   };
   readonly space: {
     readonly xs: "0.25rem";
@@ -422,8 +424,8 @@ export declare const tokens: {
   readonly shadow: {
     readonly modal: "0 8px 32px rgba(0, 0, 0, 0.18)";
     readonly tooltip: "0 6px 20px rgba(0, 0, 0, 0.28)";
-    readonly card: "8px 8px 0 #3D434B";
-    readonly "card-hover": "12px 12px 0 #3D434B";
+    readonly card: "0 0 0 rgba(0, 0, 0, 0)";
+    readonly "card-hover": "0 10px 24px rgba(20, 23, 28, 0.25)";
     readonly popover: "0 10px 24px rgba(20, 23, 28, 0.25)";
   };
   readonly motion: {

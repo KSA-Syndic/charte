@@ -51,16 +51,16 @@ test('contrastes WCAG AA sur fond blanc', () => {
   // Menus : texte lisible, trait de la rubrique en cours visible (élément graphique, 3:1).
   assert.ok(esm.contrast(esm.get('color.nav.text'), bg) >= 4.5);
   assert.ok(esm.contrast(esm.get('color.nav.active'), bg) >= 3);
-  // Boutons : texte lisible au repos et au survol, contour du secondaire visible au survol.
-  for (const fond of ['color.button.primary.background', 'color.button.primary.hover'])
-    assert.ok(esm.contrast(esm.get('color.button.primary.text'), esm.get(fond)) >= 4.5, fond);
+  // Boutons : le principal est sur l'orange officiel (choix de la section, comme cfdt.fr) : 3:1 au
+  // repos (AA pour du texte gras ou grand), 4,5:1 au survol ; contour du secondaire visible au survol.
+  assert.ok(esm.contrast(esm.get('color.button.primary.text'), esm.get('color.button.primary.background')) >= 3);
+  assert.ok(esm.contrast(esm.get('color.button.primary.text'), esm.get('color.button.primary.hover')) >= 4.5);
   for (const fond of ['color.button.secondary.background', 'color.button.secondary.hover'])
     assert.ok(esm.contrast(esm.get('color.button.secondary.text'), esm.get(fond)) >= 4.5, fond);
   assert.ok(esm.contrast(esm.get('color.button.secondary.border-hover'), bg) >= 3);
-  // Cartes : texte lisible sur chaque aplat, ombre décalée visible sur fond blanc.
+  // Cartes : texte lisible sur chaque aplat.
   for (const v of ['', '.peche', '.orange', '.indigo', '.bordeaux', '.petrole'])
     assert.ok(esm.contrast(esm.get(`color.card${v}.text`), esm.get(`color.card${v}.background`)) >= 4.5, `carte${v}`);
-  assert.ok(esm.contrast(esm.get('color.card.shadow'), bg) >= 3);
   // Encadré important : texte courant sur fond pêche.
   assert.ok(esm.contrast(esm.get('color.text.default'), esm.get('color.primary.subtle')) >= 4.5);
 });
@@ -70,7 +70,7 @@ test('orange officiel CFDT et composants', async () => {
   assert.equal(esm.get('color.brand.logo'), esm.get('color.brand.orange'));
   assert.equal(esm.get('radius.button'), '999px');
   assert.equal(esm.get('radius.card'), '0');
-  assert.equal(esm.get('shadow.card'), '8px 8px 0 #3D434B');
+  assert.equal(esm.get('shadow.card-hover'), esm.get('shadow.popover'));
   const css = await readFile(dist('css/composants.css'), 'utf8');
   const tokensCss = await readFile(dist('css/tokens.css'), 'utf8');
   for (const [, ref] of css.matchAll(/var\((--charte-[\w-]+)\)/g))

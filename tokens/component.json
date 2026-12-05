@@ -19,8 +19,8 @@
   "card": {
     "$type": "dimension",
     "padding": { "$value": "{space.lg}" },
-    "gap": { "$value": "{space.lg}", "$description": "Écart entre deux cartes d'une grille (laisse la place de l'ombre)." },
-    "offset": { "$value": { "value": 8, "unit": "px" }, "$description": "Décalage de l'ombre pleine (shadow.card), vers la droite et vers le bas." },
-    "lift": { "$value": { "value": 4, "unit": "px" }, "$description": "Soulèvement d'une carte cliquable au survol (vers le haut et la gauche)." }
+    "gap": { "$value": "{space.md}", "$description": "Écart entre deux cartes d'une grille." },
+    "offset": { "$value": { "value": 0, "unit": "px" }, "$description": "Obsolète depuis la 1.3.1 (plus d'ombre décalée) : vaut 0, ne plus l'utiliser." },
+    "lift": { "$value": { "value": 2, "unit": "px" }, "$description": "Une carte cliquable monte d'autant au survol (translateY)." }
   }
 }

@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.3.0 : variables SCSS. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.3.1 : variables SCSS. Fichier généré par build/build.mjs, ne pas modifier.
 $charte-color-white: #FFFFFF !default;
 $charte-color-black: #000000 !default;
 $charte-color-brand-orange: #E7591C !default;
@@ -76,8 +76,8 @@ $charte-color-link-hover: #143D9A !default;
 $charte-color-focus: #1F4FB0 !default;
 $charte-color-nav-text: #14171C !default;
 $charte-color-nav-active: #E7591C !default;
-$charte-color-button-primary-background: #C04E0F !default;
-$charte-color-button-primary-hover: #A3430D !default;
+$charte-color-button-primary-background: #E7591C !default;
+$charte-color-button-primary-hover: #C04E0F !default;
 $charte-color-button-primary-text: #FFFFFF !default;
 $charte-color-button-secondary-background: #FBD6B9 !default;
 $charte-color-button-secondary-hover: #F7C29A !default;
@@ -86,7 +86,8 @@ $charte-color-button-secondary-border-hover: #C04E0F !default;
 $charte-color-button-secondary-text: #14171C !default;
 $charte-color-card-background: #FFFFFF !default;
 $charte-color-card-text: #14171C !default;
-$charte-color-card-border: #D5DAE1 !default;
+$charte-color-card-border: #E3E6EB !default;
+$charte-color-card-border-hover: rgba(231, 89, 28, 0.25) !default;
 $charte-color-card-shadow: #3D434B !default;
 $charte-color-card-peche-background: #FBD6B9 !default;
 $charte-color-card-peche-text: #14171C !default;
@@ -128,9 +129,9 @@ $charte-hint-padding-y: 0.5rem !default;
 $charte-hint-border-width: 4px !default;
 $charte-hint-spacing: 1rem !default;
 $charte-card-padding: 1.5rem !default;
-$charte-card-gap: 1.5rem !default;
-$charte-card-offset: 8px !default;
-$charte-card-lift: 4px !default;
+$charte-card-gap: 1rem !default;
+$charte-card-offset: 0 !default;
+$charte-card-lift: 2px !default;
 $charte-space-xs: 0.25rem !default;
 $charte-space-sm: 0.5rem !default;
 $charte-space-md: 1rem !default;
@@ -150,8 +151,8 @@ $charte-border-width-strong: 2px !default;
 $charte-border-width-accent: 4px !default;
 $charte-shadow-modal: 0 8px 32px rgba(0, 0, 0, 0.18) !default;
 $charte-shadow-tooltip: 0 6px 20px rgba(0, 0, 0, 0.28) !default;
-$charte-shadow-card: 8px 8px 0 #3D434B !default;
-$charte-shadow-card-hover: 12px 12px 0 #3D434B !default;
+$charte-shadow-card: 0 0 0 rgba(0, 0, 0, 0) !default;
+$charte-shadow-card-hover: 0 10px 24px rgba(20, 23, 28, 0.25) !default;
 $charte-shadow-popover: 0 10px 24px rgba(20, 23, 28, 0.25) !default;
 $charte-motion-duration-fast: 120ms !default;
 $charte-motion-duration-normal: 200ms !default;
@@ -268,6 +269,7 @@ $charte-tokens: (
   "color.card.background": $charte-color-card-background,
   "color.card.text": $charte-color-card-text,
   "color.card.border": $charte-color-card-border,
+  "color.card.border-hover": $charte-color-card-border-hover,
   "color.card.shadow": $charte-color-card-shadow,
   "color.card.peche.background": $charte-color-card-peche-background,
   "color.card.peche.text": $charte-color-card-peche-text,

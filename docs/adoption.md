@@ -68,4 +68,4 @@ les branche sur les tokens des composants plutôt que sur des valeurs écrites e
 |---|---|---|---|
 | Bouton | `--charte-color-button-*` | `--charte-button-height`, `-padding-x`, `-padding-y`, `-gap`, `-spacing` | `--charte-radius-button` (pilule) |
 | Encadré | `--charte-color-{info,success,warning,danger}[-subtle]`, `--charte-color-primary-subtle` | `--charte-hint-padding-x`, `-padding-y`, `-border-width`, `-spacing` | `--charte-radius-hint` |
-| Carte | `--charte-color-card-*` | `--charte-card-padding`, `-gap`, `-lift` | `--charte-radius-card`, `--charte-shadow-card`, `--charte-shadow-card-hover` |
+| Carte | `--charte-color-card-*` (survol : `--charte-color-card-border-hover`) | `--charte-card-padding`, `-gap`, `-lift` | `--charte-radius-card`, au survol `--charte-shadow-card-hover` et `translateY(-lift)` |

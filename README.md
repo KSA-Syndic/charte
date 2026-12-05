@@ -55,25 +55,27 @@ La charte reprend l'essentiel de la [charte graphique CFDT](https://www.cfdt.fr/
 (2013, surtout faite pour l'imprimé) et du site cfdt.fr, en gardant l'identité de nos outils
 (Inter, liens bleus, contrastes AA, cibles de 44 px) :
 
-- **orange officiel** `color.brand.orange` #E7591C (Pantone 166), seule couleur d'identité ; le texte
-  et les boutons orange restent en orange foncé #C04E0F pour être lisibles ;
+- **orange officiel** `color.brand.orange` #E7591C (Pantone 166), seule couleur d'identité, aussi
+  sur les boutons principaux ; le texte orange reste en orange foncé #C04E0F pour être lisible ;
 - **couleurs d'accompagnement** `color.cfdt.*` (pêche, bordeaux, indigo, pétrole…), « réservées à un
   usage secondaire » : fonds d'accent, aplats des cartes ;
 - **bureautique en Arial**, la police de remplacement de la charte CFDT (Gotham n'est pas libre) ;
-- **composants de cfdt.fr** (`dist/css/composants.css`) : boutons en pilule, cartes à angles droits
-  posées sur une ombre pleine décalée, aplats de couleur, titre souligné d'un trait orange.
+- **composants de cfdt.fr** (`dist/css/composants.css`) : boutons en pilule, cartes à angles droits,
+  aplats de couleur, titre souligné d'un trait orange.
 
 Boutons (`color.button.*`, `button.*`) : deux variantes, en pilule (`radius.button`), sur une hauteur
-de `button.height` (44 px). Le principal (fond orange foncé, texte blanc) sert à l'action à faire
+de `button.height` (44 px). Le principal (fond orange officiel, orange foncé au survol, texte blanc
+à 3,6:1, donc conforme AA seulement en gras de 18,7 px ou plus) sert à l'action à faire
 dans un bloc, avec au besoin une flèche dans une pastille ronde ; les autres boutons sont secondaires
 (fond pêche, contour orange au survol). Pas de bouton bleu : le bleu reste aux liens du texte.
 
 Encadrés (`hint.*`, `radius.hint`) : angles droits, fond teinté, barre de couleur de 4 px à gauche ;
 l'encadré important est pêche à barre orange.
 
-Cartes (`color.card.*`, `card.*`, `shadow.card`) : angles droits (`radius.card`), ombre pleine
-décalée de 8 px ; blanches à contour gris, ou en aplat pêche, orange, indigo, bordeaux ou pétrole.
-Une carte-lien se soulève au survol.
+Cartes (`color.card.*`, `card.*`) : angles droits (`radius.card`), à plat ; blanches à contour
+gris, ou en aplat pêche, orange, indigo, bordeaux ou pétrole. Une carte-lien monte de 2 px au survol
+(`card.lift`), avec une ombre douce (`shadow.card-hover`) et un contour orangé
+(`color.card.border-hover`).
 
 ## Installer
 

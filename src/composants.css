@@ -1,6 +1,5 @@
 /* Composants communs, à charger après charte.css : boutons, encadrés, cartes, titre souligné.
-   Inspirés de cfdt.fr (boutons en pilule, cartes à angles droits sur une ombre décalée, aplats de la
-   charte CFDT), avec les règles de la charte : cibles de 44 px, contrastes AA, focus visible.
+   Inspirés de cfdt.fr (boutons en pilule, cartes à angles droits, aplats de la charte CFDT), avec les règles de la charte : cibles de 44 px, contrastes AA, focus visible.
    Classes préfixées « charte- » : sans effet sur les styles existants d'une app. */
 
 /* ---------- Boutons ---------- */
@@ -106,16 +105,14 @@
 .charte-encadre--important { border-left-color: var(--charte-color-primary); background: var(--charte-color-primary-subtle); }
 
 /* ---------- Cartes ---------- */
-/* Angles droits, posées sur une ombre pleine décalée. Blanche par défaut, ou un aplat CFDT
-   (--peche, --orange, --indigo, --bordeaux, --petrole). Une carte-lien (<a class="charte-carte">)
-   se soulève au survol. */
+/* Angles droits, à plat. Blanche à contour gris par défaut, ou un aplat CFDT (--peche, --orange,
+   --indigo, --bordeaux, --petrole). Une carte-lien (<a class="charte-carte">) monte légèrement au
+   survol, avec une ombre douce et un contour orangé. */
 
 .charte-cartes {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
   gap: var(--charte-card-gap);
-  /* Place de l'ombre décalée de la dernière colonne et de la dernière rangée. */
-  padding: 0 var(--charte-card-offset) var(--charte-card-offset) 0;
 }
 
 .charte-carte {
@@ -128,7 +125,6 @@
   border-radius: var(--charte-radius-card);
   background: var(--charte-carte-fond, var(--charte-color-card-background));
   color: var(--charte-carte-texte, var(--charte-color-card-text));
-  box-shadow: var(--charte-shadow-card);
   text-decoration: none;
 }
 
@@ -152,12 +148,14 @@ a.charte-carte:hover { color: var(--charte-carte-texte, var(--charte-color-card-
 a.charte-carte {
   transition:
     transform var(--charte-motion-duration-normal) var(--charte-motion-easing-standard),
-    box-shadow var(--charte-motion-duration-normal) var(--charte-motion-easing-standard);
+    box-shadow var(--charte-motion-duration-normal) var(--charte-motion-easing-standard),
+    border-color var(--charte-motion-duration-normal) var(--charte-motion-easing-standard);
 }
 
 a.charte-carte:hover {
-  transform: translate(calc(-1 * var(--charte-card-lift)), calc(-1 * var(--charte-card-lift)));
+  border-color: var(--charte-carte-contour, var(--charte-color-card-border-hover));
   box-shadow: var(--charte-shadow-card-hover);
+  transform: translateY(calc(-1 * var(--charte-card-lift)));
 }
 
 a.charte-carte:focus-visible {

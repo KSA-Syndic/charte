@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.3.0 : module ES. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.3.1 : module ES. Fichier généré par build/build.mjs, ne pas modifier.
 export const CSS_PREFIX = '--charte-';
 
 /** 'color.text.default' -> '--charte-color-text' (le dernier segment « default » est omis). */
@@ -54,7 +54,7 @@ export function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const version = "1.3.0";
+const version = "1.3.1";
 const flat = Object.freeze({
   "color.white": "#FFFFFF",
   "color.black": "#000000",
@@ -133,8 +133,8 @@ const flat = Object.freeze({
   "color.focus": "#1F4FB0",
   "color.nav.text": "#14171C",
   "color.nav.active": "#E7591C",
-  "color.button.primary.background": "#C04E0F",
-  "color.button.primary.hover": "#A3430D",
+  "color.button.primary.background": "#E7591C",
+  "color.button.primary.hover": "#C04E0F",
   "color.button.primary.text": "#FFFFFF",
   "color.button.secondary.background": "#FBD6B9",
   "color.button.secondary.hover": "#F7C29A",
@@ -143,7 +143,8 @@ const flat = Object.freeze({
   "color.button.secondary.text": "#14171C",
   "color.card.background": "#FFFFFF",
   "color.card.text": "#14171C",
-  "color.card.border": "#D5DAE1",
+  "color.card.border": "#E3E6EB",
+  "color.card.border-hover": "rgba(231, 89, 28, 0.25)",
   "color.card.shadow": "#3D434B",
   "color.card.peche.background": "#FBD6B9",
   "color.card.peche.text": "#14171C",
@@ -185,9 +186,9 @@ const flat = Object.freeze({
   "hint.border-width": "4px",
   "hint.spacing": "1rem",
   "card.padding": "1.5rem",
-  "card.gap": "1.5rem",
-  "card.offset": "8px",
-  "card.lift": "4px",
+  "card.gap": "1rem",
+  "card.offset": "0",
+  "card.lift": "2px",
   "space.xs": "0.25rem",
   "space.sm": "0.5rem",
   "space.md": "1rem",
@@ -207,8 +208,8 @@ const flat = Object.freeze({
   "border.width.accent": "4px",
   "shadow.modal": "0 8px 32px rgba(0, 0, 0, 0.18)",
   "shadow.tooltip": "0 6px 20px rgba(0, 0, 0, 0.28)",
-  "shadow.card": "8px 8px 0 #3D434B",
-  "shadow.card-hover": "12px 12px 0 #3D434B",
+  "shadow.card": "0 0 0 rgba(0, 0, 0, 0)",
+  "shadow.card-hover": "0 10px 24px rgba(20, 23, 28, 0.25)",
   "shadow.popover": "0 10px 24px rgba(20, 23, 28, 0.25)",
   "motion.duration.fast": "120ms",
   "motion.duration.normal": "200ms",
@@ -345,8 +346,8 @@ const tokens = {
     },
     "button": {
       "primary": {
-        "background": "#C04E0F",
-        "hover": "#A3430D",
+        "background": "#E7591C",
+        "hover": "#C04E0F",
         "text": "#FFFFFF"
       },
       "secondary": {
@@ -360,7 +361,8 @@ const tokens = {
     "card": {
       "background": "#FFFFFF",
       "text": "#14171C",
-      "border": "#D5DAE1",
+      "border": "#E3E6EB",
+      "border-hover": "rgba(231, 89, 28, 0.25)",
       "shadow": "#3D434B",
       "peche": {
         "background": "#FBD6B9",
@@ -431,9 +433,9 @@ const tokens = {
   },
   "card": {
     "padding": "1.5rem",
-    "gap": "1.5rem",
-    "offset": "8px",
-    "lift": "4px"
+    "gap": "1rem",
+    "offset": "0",
+    "lift": "2px"
   },
   "space": {
     "xs": "0.25rem",
@@ -463,8 +465,8 @@ const tokens = {
   "shadow": {
     "modal": "0 8px 32px rgba(0, 0, 0, 0.18)",
     "tooltip": "0 6px 20px rgba(0, 0, 0, 0.28)",
-    "card": "8px 8px 0 #3D434B",
-    "card-hover": "12px 12px 0 #3D434B",
+    "card": "0 0 0 rgba(0, 0, 0, 0)",
+    "card-hover": "0 10px 24px rgba(20, 23, 28, 0.25)",
     "popover": "0 10px 24px rgba(20, 23, 28, 0.25)"
   },
   "motion": {
@@ -513,7 +515,7 @@ const tokens = {
 };
 const office = {
   "name": "Charte KSA Syndic",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
@@ -606,8 +608,8 @@ const office = {
     "color.focus": "1F4FB0",
     "color.nav.text": "14171C",
     "color.nav.active": "E7591C",
-    "color.button.primary.background": "C04E0F",
-    "color.button.primary.hover": "A3430D",
+    "color.button.primary.background": "E7591C",
+    "color.button.primary.hover": "C04E0F",
     "color.button.primary.text": "FFFFFF",
     "color.button.secondary.background": "FBD6B9",
     "color.button.secondary.hover": "F7C29A",
@@ -616,7 +618,8 @@ const office = {
     "color.button.secondary.text": "14171C",
     "color.card.background": "FFFFFF",
     "color.card.text": "14171C",
-    "color.card.border": "D5DAE1",
+    "color.card.border": "E3E6EB",
+    "color.card.border-hover": "F9D5C6",
     "color.card.shadow": "3D434B",
     "color.card.peche.background": "FBD6B9",
     "color.card.peche.text": "14171C",
@@ -1035,14 +1038,14 @@ const office = {
       28
     ],
     "color.button.primary.background": [
+      231,
+      89,
+      28
+    ],
+    "color.button.primary.hover": [
       192,
       78,
       15
-    ],
-    "color.button.primary.hover": [
-      163,
-      67,
-      13
     ],
     "color.button.primary.text": [
       255,
@@ -1085,9 +1088,14 @@ const office = {
       28
     ],
     "color.card.border": [
+      227,
+      230,
+      235
+    ],
+    "color.card.border-hover": [
+      249,
       213,
-      218,
-      225
+      198
     ],
     "color.card.shadow": [
       61,
