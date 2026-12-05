@@ -25,6 +25,7 @@
       "strong": { "$value": "{color.brand.orange-dark}" },
       "soft": { "$value": "{color.brand.orange-light}" },
       "tint": { "$value": "{color.alpha.orange-6}" },
+      "subtle": { "$value": "{color.cfdt.peche}", "$description": "Fond d'accent opaque (pêche CFDT) : bouton secondaire, encadré important, carte pêche." },
       "border": { "$value": "{color.alpha.orange-25}" }
     },
     "link": {
@@ -37,18 +38,45 @@
       "active": { "$value": "{color.brand.orange}", "$description": "Trait sous la rubrique en cours et survol d'un lien de menu (élément graphique : contraste 3:1)." }
     },
     "button": {
-      "$description": "Boutons (liens ou <button>) : hauteur size.target, angles droits (radius.button), texte en gras moyen. Un seul bouton principal par bloc, les autres en secondaire.",
+      "$description": "Boutons (liens ou <button>) en pilule, comme cfdt.fr : hauteur button.height, arrondi radius.button, texte en gras moyen. Un seul bouton principal par bloc, les autres en secondaire.",
       "primary": {
         "background": { "$value": "{color.brand.orange-dark}", "$description": "Bouton principal (action à faire : contacter, rechercher, ouvrir)." },
         "hover": { "$value": "{color.brand.orange-darker}" },
         "text": { "$value": "{color.white}" }
       },
       "secondary": {
-        "background": { "$value": "{color.white}", "$description": "Bouton secondaire (autres actions, boutons dans le texte)." },
-        "hover": { "$value": "{color.neutral.50}" },
-        "border": { "$value": "{color.neutral.300}" },
+        "background": { "$value": "{color.cfdt.peche}", "$description": "Bouton secondaire (autres actions, boutons dans le texte) : fond pêche, comme « Espace adhérent·e » sur cfdt.fr." },
+        "hover": { "$value": "{color.cfdt.peche-fonce}" },
+        "border": { "$value": "{color.cfdt.peche}" },
         "border-hover": { "$value": "{color.brand.orange-dark}" },
         "text": { "$value": "{color.neutral.900}" }
+      }
+    },
+    "card": {
+      "$description": "Cartes à angles droits posées sur une ombre pleine décalée (effet de superposition de cfdt.fr). Fond blanc par défaut, ou un aplat de la charte CFDT.",
+      "background": { "$value": "{color.white}" },
+      "text": { "$value": "{color.neutral.900}" },
+      "border": { "$value": "{color.neutral.300}", "$description": "Contour d'une carte blanche (inutile sur un aplat)." },
+      "shadow": { "$value": "{color.neutral.700}", "$description": "Couleur de l'ombre décalée (voir shadow.card)." },
+      "peche": {
+        "background": { "$value": "{color.cfdt.peche}" },
+        "text": { "$value": "{color.neutral.900}" }
+      },
+      "orange": {
+        "background": { "$value": "{color.brand.orange-dark}", "$description": "Orange foncé plutôt que l'orange officiel : texte blanc lisible à toute taille." },
+        "text": { "$value": "{color.white}" }
+      },
+      "indigo": {
+        "background": { "$value": "{color.cfdt.indigo}" },
+        "text": { "$value": "{color.white}" }
+      },
+      "bordeaux": {
+        "background": { "$value": "{color.cfdt.bordeaux}" },
+        "text": { "$value": "{color.white}" }
+      },
+      "petrole": {
+        "background": { "$value": "{color.cfdt.petrole}" },
+        "text": { "$value": "{color.white}" }
       }
     },
     "success": {

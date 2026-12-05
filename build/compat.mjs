@@ -75,7 +75,7 @@ export const COMPAT = {
       ['--color-accent-success', 'color.success.default', '#3bad3b'],
       ['--color-accent-success-tint', 'color.success.subtle', 'rgba(59, 173, 59, 0.1)'],
       ['--color-accent-important', 'color.primary.default', '#8144dd'],
-      ['--color-accent-important-tint', 'color.primary.tint', 'rgba(129, 68, 221, 0.1)'],
+      ['--color-accent-important-tint', 'color.primary.subtle', 'rgba(129, 68, 221, 0.1)'],
       ['--color-accent-warning', 'color.warning.default', '#f59e42'],
       ['--color-accent-warning-tint', 'color.warning.subtle', 'rgba(245, 158, 66, 0.1)'],
       ['--color-accent-caution', 'color.danger.default', '#d84747'],

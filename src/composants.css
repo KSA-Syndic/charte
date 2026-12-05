@@ -1,0 +1,197 @@
+/* Composants communs, à charger après charte.css : boutons, encadrés, cartes, titre souligné.
+   Inspirés de cfdt.fr (boutons en pilule, cartes à angles droits sur une ombre décalée, aplats de la
+   charte CFDT), avec les règles de la charte : cibles de 44 px, contrastes AA, focus visible.
+   Classes préfixées « charte- » : sans effet sur les styles existants d'une app. */
+
+/* ---------- Boutons ---------- */
+/* Principal : l'action à faire dans un bloc (un seul par bloc). Secondaire (--second) : les autres. */
+
+.charte-bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--charte-button-gap);
+  box-sizing: border-box;
+  min-height: var(--charte-button-height);
+  padding: var(--charte-button-padding-y) var(--charte-button-padding-x);
+  border: var(--charte-border-width) solid var(--charte-color-button-primary-background);
+  border-radius: var(--charte-radius-button);
+  background: var(--charte-color-button-primary-background);
+  color: var(--charte-color-button-primary-text);
+  font: inherit;
+  font-weight: var(--charte-font-weight-semibold);
+  line-height: var(--charte-font-line-height-tight);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--charte-motion-duration-fast) var(--charte-motion-easing-standard),
+    border-color var(--charte-motion-duration-fast) var(--charte-motion-easing-standard);
+}
+
+.charte-bouton:visited,
+.charte-bouton:hover { color: var(--charte-color-button-primary-text); text-decoration: none; }
+
+.charte-bouton:hover {
+  border-color: var(--charte-color-button-primary-hover);
+  background: var(--charte-color-button-primary-hover);
+}
+
+.charte-bouton--second,
+.charte-bouton--second:visited,
+.charte-bouton--second:hover { color: var(--charte-color-button-secondary-text); }
+
+.charte-bouton--second {
+  border-color: var(--charte-color-button-secondary-border);
+  background: var(--charte-color-button-secondary-background);
+}
+
+.charte-bouton--second:hover {
+  border-color: var(--charte-color-button-secondary-border-hover);
+  background: var(--charte-color-button-secondary-hover);
+}
+
+.charte-bouton:focus-visible {
+  outline: var(--charte-border-width-strong) solid var(--charte-color-focus);
+  outline-offset: 2px;
+}
+
+/* Flèche dans une pastille ronde, au bout du bouton (« Adhérer → » de cfdt.fr). Contenu : une icône ou → */
+.charte-bouton__icone {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--charte-button-icon);
+  height: var(--charte-button-icon);
+  margin-right: calc(var(--charte-button-padding-x) / -2);
+  border-radius: var(--charte-radius-pill);
+  background: var(--charte-color-button-primary-text);
+  color: var(--charte-color-button-primary-background);
+  transition: transform var(--charte-motion-duration-fast) var(--charte-motion-easing-standard);
+}
+
+.charte-bouton--second .charte-bouton__icone {
+  background: var(--charte-color-button-primary-background);
+  color: var(--charte-color-button-primary-text);
+}
+
+.charte-bouton:hover .charte-bouton__icone { transform: translateX(2px); }
+
+.charte-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--charte-button-spacing);
+}
+
+/* ---------- Encadrés ---------- */
+/* Fond teinté et barre de couleur à gauche, angles droits. Sans modificateur : encadré neutre. */
+
+.charte-encadre {
+  margin: var(--charte-hint-spacing) 0;
+  padding: var(--charte-hint-padding-y) var(--charte-hint-padding-x);
+  border-left: var(--charte-hint-border-width) solid var(--charte-color-border-strong);
+  border-radius: var(--charte-radius-hint);
+  background: var(--charte-color-background-subtle);
+  color: var(--charte-color-text);
+}
+
+.charte-encadre > :first-child { margin-top: 0; }
+.charte-encadre > :last-child { margin-bottom: 0; }
+
+.charte-encadre--info { border-left-color: var(--charte-color-info); background: var(--charte-color-info-subtle); }
+.charte-encadre--success { border-left-color: var(--charte-color-success); background: var(--charte-color-success-subtle); }
+.charte-encadre--warning { border-left-color: var(--charte-color-warning); background: var(--charte-color-warning-subtle); }
+.charte-encadre--danger { border-left-color: var(--charte-color-danger); background: var(--charte-color-danger-subtle); }
+.charte-encadre--important { border-left-color: var(--charte-color-primary); background: var(--charte-color-primary-subtle); }
+
+/* ---------- Cartes ---------- */
+/* Angles droits, posées sur une ombre pleine décalée. Blanche par défaut, ou un aplat CFDT
+   (--peche, --orange, --indigo, --bordeaux, --petrole). Une carte-lien (<a class="charte-carte">)
+   se soulève au survol. */
+
+.charte-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  gap: var(--charte-card-gap);
+  /* Place de l'ombre décalée de la dernière colonne et de la dernière rangée. */
+  padding: 0 var(--charte-card-offset) var(--charte-card-offset) 0;
+}
+
+.charte-carte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--charte-space-sm);
+  box-sizing: border-box;
+  padding: var(--charte-card-padding);
+  border: var(--charte-border-width) solid var(--charte-carte-contour, var(--charte-color-card-border));
+  border-radius: var(--charte-radius-card);
+  background: var(--charte-carte-fond, var(--charte-color-card-background));
+  color: var(--charte-carte-texte, var(--charte-color-card-text));
+  box-shadow: var(--charte-shadow-card);
+  text-decoration: none;
+}
+
+/* Aplats : variables locales, pour que la couleur du texte l'emporte aussi sur celle des liens. */
+.charte-carte--peche,
+.charte-carte--orange,
+.charte-carte--indigo,
+.charte-carte--bordeaux,
+.charte-carte--petrole { --charte-carte-contour: transparent; }
+
+.charte-carte--peche { --charte-carte-fond: var(--charte-color-card-peche-background); --charte-carte-texte: var(--charte-color-card-peche-text); }
+.charte-carte--orange { --charte-carte-fond: var(--charte-color-card-orange-background); --charte-carte-texte: var(--charte-color-card-orange-text); }
+.charte-carte--indigo { --charte-carte-fond: var(--charte-color-card-indigo-background); --charte-carte-texte: var(--charte-color-card-indigo-text); }
+.charte-carte--bordeaux { --charte-carte-fond: var(--charte-color-card-bordeaux-background); --charte-carte-texte: var(--charte-color-card-bordeaux-text); }
+.charte-carte--petrole { --charte-carte-fond: var(--charte-color-card-petrole-background); --charte-carte-texte: var(--charte-color-card-petrole-text); }
+
+a.charte-carte,
+a.charte-carte:visited,
+a.charte-carte:hover { color: var(--charte-carte-texte, var(--charte-color-card-text)); }
+
+a.charte-carte {
+  transition:
+    transform var(--charte-motion-duration-normal) var(--charte-motion-easing-standard),
+    box-shadow var(--charte-motion-duration-normal) var(--charte-motion-easing-standard);
+}
+
+a.charte-carte:hover {
+  transform: translate(calc(-1 * var(--charte-card-lift)), calc(-1 * var(--charte-card-lift)));
+  box-shadow: var(--charte-shadow-card-hover);
+}
+
+a.charte-carte:focus-visible {
+  outline: var(--charte-border-width-strong) solid var(--charte-color-focus);
+  outline-offset: 3px;
+}
+
+.charte-carte__titre {
+  margin: 0;
+  font-family: var(--charte-font-family-heading);
+  font-size: var(--charte-font-size-xl);
+  font-weight: var(--charte-font-weight-bold);
+  line-height: var(--charte-font-line-height-tight);
+}
+
+/* « Voir la page → » en bas de la carte. */
+.charte-carte__lien {
+  margin-top: auto;
+  padding-top: var(--charte-space-sm);
+  font-size: var(--charte-font-size-sm);
+  font-weight: var(--charte-font-weight-bold);
+}
+
+/* ---------- Titre souligné ---------- */
+/* Trait orange sous un titre de page (cfdt.fr), sur la largeur du texte. */
+
+.charte-titre-souligne {
+  display: inline;
+  padding-bottom: 0.15em;
+  background: linear-gradient(var(--charte-color-primary), var(--charte-color-primary)) left bottom / 100% var(--charte-border-width-accent) no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.charte-carte:hover { transform: none; }
+}

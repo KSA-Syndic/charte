@@ -7,6 +7,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%23E7591C'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="dist/css/charte.css">
   <link rel="stylesheet" href="dist/css/base.css">
+  <link rel="stylesheet" href="dist/css/composants.css">
   <style>
     header { background: var(--charte-color-primary); color: var(--charte-color-text-on-primary); padding: var(--charte-space-xl) var(--charte-space-lg); }
     header h1 { margin: 0; font-size: var(--charte-font-size-3xl); }
@@ -24,9 +25,6 @@
     .boite { width: 5rem; height: 3.5rem; background: var(--charte-color-background-subtle); border: var(--charte-border-width) solid var(--charte-color-border); }
     .serie { display: flex; height: 2.5rem; border-radius: var(--charte-radius-md); overflow: hidden; }
     .serie span { flex: 1; }
-    .bouton { display: inline-block; padding: var(--charte-space-sm) var(--charte-space-md); border: 0; background: var(--charte-color-primary-strong); color: var(--charte-color-text-on-primary); font-weight: 600; min-height: var(--charte-size-target); }
-    .bouton:hover { background: var(--charte-color-primary); }
-    .etat { padding: var(--charte-space-sm) var(--charte-space-md); border-left: 4px solid; margin: var(--charte-space-sm) 0; }
     pre { background: var(--charte-color-background-inverse); color: var(--charte-color-text-inverse); padding: var(--charte-space-md); border-radius: var(--charte-radius-md); overflow: auto; font-size: var(--charte-font-size-sm); }
   </style>
 </head>
@@ -52,9 +50,39 @@
     <h2>Espacements, rayons, ombres</h2>
     <div id="mesures"></div>
 
-    <h2>Exemples</h2>
-    <p><button class="bouton" type="button">Calculer mon salaire</button> <a href="#">Un lien hypertexte</a></p>
-    <div id="etats"></div>
+    <h2>Composants</h2>
+    <p>Fichier <code>dist/css/composants.css</code>, à charger après <code>charte.css</code>. Inspirés de cfdt.fr :
+      boutons en pilule, cartes à angles droits sur une ombre décalée, aplats de la charte CFDT.</p>
+
+    <h3>Titre souligné</h3>
+    <p style="font: var(--charte-font-weight-bold) var(--charte-font-size-3xl)/1.2 var(--charte-font-family-heading)"><span class="charte-titre-souligne">Notre fonctionnement</span></p>
+
+    <h3>Boutons</h3>
+    <div class="charte-boutons">
+      <a class="charte-bouton" href="#">Adhérer <span class="charte-bouton__icone" aria-hidden="true">→</span></a>
+      <button class="charte-bouton" type="button">Calculer mon salaire</button>
+      <button class="charte-bouton charte-bouton--second" type="button">Espace adhérent·e</button>
+      <a class="charte-bouton charte-bouton--second" href="#">Télécharger le PDF <span class="charte-bouton__icone" aria-hidden="true">↓</span></a>
+    </div>
+    <p><a href="#">Un lien hypertexte</a> reste bleu, souligné.</p>
+
+    <h3>Encadrés</h3>
+    <div class="charte-encadre">Encadré neutre : une précision sans enjeu.</div>
+    <div class="charte-encadre charte-encadre--important">Important : la prime d'ancienneté se calcule sur le minimum de ta classe.</div>
+    <div class="charte-encadre charte-encadre--info">Le calcul se fait sur l'année civile.</div>
+    <div class="charte-encadre charte-encadre--success">Ton salaire respecte le minimum.</div>
+    <div class="charte-encadre charte-encadre--warning">Estimation : vérifie ton temps de travail.</div>
+    <div class="charte-encadre charte-encadre--danger">Écart avec le minimum conventionnel.</div>
+
+    <h3>Cartes</h3>
+    <div class="charte-cartes">
+      <a class="charte-carte charte-carte--peche" href="#"><p class="charte-carte__titre">Comment est organisée la section</p><span class="charte-carte__lien">Voir la page →</span></a>
+      <a class="charte-carte charte-carte--orange" href="#"><p class="charte-carte__titre">Présentation de l'organisation</p><span class="charte-carte__lien">Voir la page →</span></a>
+      <a class="charte-carte charte-carte--indigo" href="#"><p class="charte-carte__titre">Les accords d'entreprise</p><span class="charte-carte__lien">Voir la page →</span></a>
+      <a class="charte-carte charte-carte--bordeaux" href="#"><p class="charte-carte__titre">Le bureau de la section</p><span class="charte-carte__lien">Voir la page →</span></a>
+      <a class="charte-carte charte-carte--petrole" href="#"><p class="charte-carte__titre">Lire les comptes</p><span class="charte-carte__lien">Voir la page →</span></a>
+      <div class="charte-carte"><p class="charte-carte__titre">Carte blanche</p><p style="margin:0">Pour un bloc de contenu, un résultat, un formulaire.</p></div>
+    </div>
 
     <h2>Charger la charte</h2>
     <pre>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/KSA-Syndic/charte@1/dist/css/charte.css"&gt;
@@ -99,8 +127,8 @@
         });
       }
       document.getElementById('version').textContent = C.version;
-      pastilles(document.getElementById('semantiques'), grouper(['text', 'background', 'border', 'primary', 'link', 'nav', 'button', 'focus', 'success', 'warning', 'danger', 'info', 'overlay']));
-      pastilles(document.getElementById('primitives'), grouper(['brand', 'neutral', 'blue', 'green', 'yellow', 'red', 'alpha', 'white', 'black']));
+      pastilles(document.getElementById('semantiques'), grouper(['text', 'background', 'border', 'primary', 'link', 'nav', 'button', 'card', 'focus', 'success', 'warning', 'danger', 'info', 'overlay']));
+      pastilles(document.getElementById('primitives'), grouper(['brand', 'cfdt', 'neutral', 'blue', 'green', 'yellow', 'red', 'alpha', 'white', 'black']));
       C.chart.forEach(function (c, i) { document.getElementById('graphiques').appendChild(el('span', { style: 'background:' + c, title: 'color.chart.' + (i + 1) + ' ' + c })); });
 
       var typo = document.getElementById('typo');
@@ -117,15 +145,12 @@
         var v = flat[p], nom = C.cssVarName(p), apercu;
         if (p.indexOf('space.') === 0) apercu = '<span style="display:inline-block;height:1rem;width:' + v + ';background:var(--charte-color-primary)"></span>';
         else if (p.indexOf('radius.') === 0) apercu = '<span class="boite" style="border-radius:' + v + '"></span>';
+        else if (/^(button|hint|card)\./.test(p)) apercu = '';
         else if (p.indexOf('shadow.') === 0) apercu = '<span class="boite" style="background:#fff;border:0;box-shadow:' + v + '"></span>';
         else return;
         mesures.appendChild(el('div', { class: 'ligne' }, '<code>' + nom + ' : ' + v + '</code>' + apercu));
       });
 
-      var etats = document.getElementById('etats');
-      [['success', 'Ton salaire respecte le minimum.'], ['warning', 'Estimation : vérifie ton temps de travail.'], ['danger', 'Écart avec le minimum conventionnel.'], ['info', 'Le calcul se fait sur l\'année civile.']].forEach(function (e) {
-        etats.appendChild(el('div', { class: 'etat', style: 'background:var(--charte-color-' + e[0] + '-subtle);border-color:var(--charte-color-' + e[0] + ');color:var(--charte-color-' + e[0] + '-text)' }, e[1]));
-      });
     })();
   </script>
 </body>

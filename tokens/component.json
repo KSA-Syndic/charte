@@ -1,0 +1,26 @@
+{
+  "$description": "Mesures des composants communs (boutons, encadrés, cartes). Les couleurs sont dans semantic.json (color.button.*, color.card.*, couleurs d'état), les arrondis dans layout.json (radius.button, radius.card, radius.hint).",
+  "button": {
+    "$type": "dimension",
+    "height": { "$value": "{size.target}", "$description": "Hauteur minimale d'un bouton (cible tactile)." },
+    "padding-x": { "$value": "{space.lg}", "$description": "Marge intérieure à gauche et à droite." },
+    "padding-y": { "$value": "{space.xs}", "$description": "Marge intérieure en haut et en bas (la hauteur minimale fait le reste)." },
+    "gap": { "$value": "{space.sm}", "$description": "Écart entre le texte et l'icône." },
+    "spacing": { "$value": "{space.sm}", "$description": "Écart entre deux boutons côte à côte ou empilés." },
+    "icon": { "$value": { "value": 28, "unit": "px" }, "$description": "Pastille ronde de la flèche d'un bouton principal, comme « Adhérer » sur cfdt.fr." }
+  },
+  "hint": {
+    "$type": "dimension",
+    "padding-x": { "$value": "{space.md}" },
+    "padding-y": { "$value": "{space.sm}" },
+    "border-width": { "$value": "{border.width.accent}", "$description": "Barre de couleur à gauche." },
+    "spacing": { "$value": "{space.md}", "$description": "Écart au-dessus et au-dessous d'un encadré." }
+  },
+  "card": {
+    "$type": "dimension",
+    "padding": { "$value": "{space.lg}" },
+    "gap": { "$value": "{space.lg}", "$description": "Écart entre deux cartes d'une grille (laisse la place de l'ombre)." },
+    "offset": { "$value": { "value": 8, "unit": "px" }, "$description": "Décalage de l'ombre pleine (shadow.card), vers la droite et vers le bas." },
+    "lift": { "$value": { "value": 4, "unit": "px" }, "$description": "Soulèvement d'une carte cliquable au survol (vers le haut et la gauche)." }
+  }
+}

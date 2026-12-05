@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.2.1 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.3.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
 export type TokenPath =
   | "color.white"
   | "color.black"
@@ -32,6 +32,23 @@ export type TokenPath =
   | "color.red.100"
   | "color.red.600"
   | "color.red.700"
+  | "color.cfdt.noir"
+  | "color.cfdt.peche"
+  | "color.cfdt.peche-fonce"
+  | "color.cfdt.ambre"
+  | "color.cfdt.rose"
+  | "color.cfdt.lilas"
+  | "color.cfdt.bordeaux"
+  | "color.cfdt.brume"
+  | "color.cfdt.lagon"
+  | "color.cfdt.bleu"
+  | "color.cfdt.indigo"
+  | "color.cfdt.petrole"
+  | "color.cfdt.greige"
+  | "color.cfdt.anis"
+  | "color.cfdt.vert"
+  | "color.cfdt.olive"
+  | "color.cfdt.kaki"
   | "color.alpha.orange-6"
   | "color.alpha.orange-25"
   | "color.alpha.black-45"
@@ -53,6 +70,7 @@ export type TokenPath =
   | "color.primary.strong"
   | "color.primary.soft"
   | "color.primary.tint"
+  | "color.primary.subtle"
   | "color.primary.border"
   | "color.link.default"
   | "color.link.hover"
@@ -67,6 +85,20 @@ export type TokenPath =
   | "color.button.secondary.border"
   | "color.button.secondary.border-hover"
   | "color.button.secondary.text"
+  | "color.card.background"
+  | "color.card.text"
+  | "color.card.border"
+  | "color.card.shadow"
+  | "color.card.peche.background"
+  | "color.card.peche.text"
+  | "color.card.orange.background"
+  | "color.card.orange.text"
+  | "color.card.indigo.background"
+  | "color.card.indigo.text"
+  | "color.card.bordeaux.background"
+  | "color.card.bordeaux.text"
+  | "color.card.petrole.background"
+  | "color.card.petrole.text"
   | "color.success.default"
   | "color.success.text"
   | "color.success.subtle"
@@ -86,6 +118,20 @@ export type TokenPath =
   | "color.chart.4"
   | "color.chart.5"
   | "color.chart.6"
+  | "button.height"
+  | "button.padding-x"
+  | "button.padding-y"
+  | "button.gap"
+  | "button.spacing"
+  | "button.icon"
+  | "hint.padding-x"
+  | "hint.padding-y"
+  | "hint.border-width"
+  | "hint.spacing"
+  | "card.padding"
+  | "card.gap"
+  | "card.offset"
+  | "card.lift"
   | "space.xs"
   | "space.sm"
   | "space.md"
@@ -98,10 +144,15 @@ export type TokenPath =
   | "radius.lg"
   | "radius.pill"
   | "radius.button"
+  | "radius.card"
+  | "radius.hint"
   | "border.width.default"
   | "border.width.strong"
+  | "border.width.accent"
   | "shadow.modal"
   | "shadow.tooltip"
+  | "shadow.card"
+  | "shadow.card-hover"
   | "shadow.popover"
   | "motion.duration.fast"
   | "motion.duration.normal"
@@ -149,7 +200,7 @@ export declare const tokens: {
     readonly white: "#FFFFFF";
     readonly black: "#000000";
     readonly brand: {
-      readonly orange: "#E15C12";
+      readonly orange: "#E7591C";
       readonly "orange-dark": "#C04E0F";
       readonly "orange-darker": "#A3430D";
       readonly "orange-light": "#F4A261";
@@ -190,9 +241,28 @@ export declare const tokens: {
       readonly "600": "#DC2626";
       readonly "700": "#C8102E";
     };
+    readonly cfdt: {
+      readonly noir: "#555554";
+      readonly peche: "#FBD6B9";
+      readonly "peche-fonce": "#F7C29A";
+      readonly ambre: "#F6A924";
+      readonly rose: "#F2AAC8";
+      readonly lilas: "#BB9AC4";
+      readonly bordeaux: "#6B3A3F";
+      readonly brume: "#DFE7EC";
+      readonly lagon: "#89CCCF";
+      readonly bleu: "#6A85BE";
+      readonly indigo: "#474090";
+      readonly petrole: "#00455E";
+      readonly greige: "#D4CBC7";
+      readonly anis: "#E4E039";
+      readonly vert: "#AAC955";
+      readonly olive: "#ADA34B";
+      readonly kaki: "#59562F";
+    };
     readonly alpha: {
-      readonly "orange-6": "rgba(225, 92, 18, 0.06)";
-      readonly "orange-25": "rgba(225, 92, 18, 0.25)";
+      readonly "orange-6": "rgba(231, 89, 28, 0.06)";
+      readonly "orange-25": "rgba(231, 89, 28, 0.25)";
       readonly "black-45": "rgba(0, 0, 0, 0.45)";
       readonly "white-8": "rgba(255, 255, 255, 0.08)";
     };
@@ -216,11 +286,12 @@ export declare const tokens: {
       readonly inverse: "rgba(255, 255, 255, 0.08)";
     };
     readonly primary: {
-      readonly default: "#E15C12";
+      readonly default: "#E7591C";
       readonly strong: "#C04E0F";
       readonly soft: "#F4A261";
-      readonly tint: "rgba(225, 92, 18, 0.06)";
-      readonly border: "rgba(225, 92, 18, 0.25)";
+      readonly tint: "rgba(231, 89, 28, 0.06)";
+      readonly subtle: "#FBD6B9";
+      readonly border: "rgba(231, 89, 28, 0.25)";
     };
     readonly link: {
       readonly default: "#1F4FB0";
@@ -229,7 +300,7 @@ export declare const tokens: {
     readonly focus: "#1F4FB0";
     readonly nav: {
       readonly text: "#14171C";
-      readonly active: "#E15C12";
+      readonly active: "#E7591C";
     };
     readonly button: {
       readonly primary: {
@@ -238,11 +309,37 @@ export declare const tokens: {
         readonly text: "#FFFFFF";
       };
       readonly secondary: {
-        readonly background: "#FFFFFF";
-        readonly hover: "#F5F6F8";
-        readonly border: "#D5DAE1";
+        readonly background: "#FBD6B9";
+        readonly hover: "#F7C29A";
+        readonly border: "#FBD6B9";
         readonly "border-hover": "#C04E0F";
         readonly text: "#14171C";
+      };
+    };
+    readonly card: {
+      readonly background: "#FFFFFF";
+      readonly text: "#14171C";
+      readonly border: "#D5DAE1";
+      readonly shadow: "#3D434B";
+      readonly peche: {
+        readonly background: "#FBD6B9";
+        readonly text: "#14171C";
+      };
+      readonly orange: {
+        readonly background: "#C04E0F";
+        readonly text: "#FFFFFF";
+      };
+      readonly indigo: {
+        readonly background: "#474090";
+        readonly text: "#FFFFFF";
+      };
+      readonly bordeaux: {
+        readonly background: "#6B3A3F";
+        readonly text: "#FFFFFF";
+      };
+      readonly petrole: {
+        readonly background: "#00455E";
+        readonly text: "#FFFFFF";
       };
     };
     readonly success: {
@@ -269,13 +366,33 @@ export declare const tokens: {
       readonly backdrop: "rgba(0, 0, 0, 0.45)";
     };
     readonly chart: {
-      readonly "1": "#E15C12";
+      readonly "1": "#E7591C";
       readonly "2": "#1F5FBF";
       readonly "3": "#2E7D62";
       readonly "4": "#C8102E";
       readonly "5": "#B8891A";
       readonly "6": "#5B6370";
     };
+  };
+  readonly button: {
+    readonly height: "44px";
+    readonly "padding-x": "1.5rem";
+    readonly "padding-y": "0.25rem";
+    readonly gap: "0.5rem";
+    readonly spacing: "0.5rem";
+    readonly icon: "28px";
+  };
+  readonly hint: {
+    readonly "padding-x": "1rem";
+    readonly "padding-y": "0.5rem";
+    readonly "border-width": "4px";
+    readonly spacing: "1rem";
+  };
+  readonly card: {
+    readonly padding: "1.5rem";
+    readonly gap: "1.5rem";
+    readonly offset: "8px";
+    readonly lift: "4px";
   };
   readonly space: {
     readonly xs: "0.25rem";
@@ -291,17 +408,22 @@ export declare const tokens: {
     readonly md: "8px";
     readonly lg: "10px";
     readonly pill: "999px";
-    readonly button: "0";
+    readonly button: "999px";
+    readonly card: "0";
+    readonly hint: "0";
   };
   readonly border: {
     readonly width: {
       readonly default: "1px";
       readonly strong: "2px";
+      readonly accent: "4px";
     };
   };
   readonly shadow: {
     readonly modal: "0 8px 32px rgba(0, 0, 0, 0.18)";
     readonly tooltip: "0 6px 20px rgba(0, 0, 0, 0.28)";
+    readonly card: "8px 8px 0 #3D434B";
+    readonly "card-hover": "12px 12px 0 #3D434B";
     readonly popover: "0 10px 24px rgba(20, 23, 28, 0.25)";
   };
   readonly motion: {

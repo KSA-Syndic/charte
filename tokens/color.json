@@ -5,11 +5,11 @@
     "white": { "$value": "#FFFFFF" },
     "black": { "$value": "#000000" },
     "brand": {
-      "orange": { "$value": "#E15C12", "$description": "Orange CFDT des interfaces (en-têtes, boutons, accents)." },
+      "orange": { "$value": "#E7591C", "$description": "Orange CFDT officiel (Pantone 166, charte CFDT) : en-têtes, accents, logo. Texte blanc dessus en gras ou en grand seulement." },
       "orange-dark": { "$value": "#C04E0F", "$description": "Orange foncé : survol, texte orange sur fond blanc (contraste AA)." },
       "orange-darker": { "$value": "#A3430D", "$description": "Orange très foncé : survol d'un bouton orange foncé." },
       "orange-light": { "$value": "#F4A261", "$description": "Orange clair : fonds d'accent, graphiques." },
-      "logo": { "$value": "#E7591C", "$description": "Orange exact du logo (favicon des deux apps). Réservé au logo." }
+      "logo": { "$value": "{color.brand.orange}", "$description": "Orange du logo (favicon des deux apps) : le même que brand.orange depuis la 1.3.0." }
     },
     "neutral": {
       "$description": "Gris froids, repris du socle des pages interactives du site (encre, gris, trait, fond).",
@@ -47,9 +47,29 @@
       "600": { "$value": "#DC2626" },
       "700": { "$value": "#C8102E" }
     },
+    "cfdt": {
+      "$description": "Charte graphique CFDT (2013) : noir et couleurs d'accompagnement, « réservées à un usage secondaire de déclinaison et en complément du orange ». Aplats des cartes, fonds d'accent, illustrations.",
+      "noir": { "$value": "#555554", "$description": "Noir de la charte CFDT (Pantone Black 7). Les apps gardent l'encre neutral.900 pour le texte." },
+      "peche": { "$value": "#FBD6B9", "$description": "Pantone 475C. Fond d'accent : bouton secondaire, encadré important, carte pêche." },
+      "peche-fonce": { "$value": "#F7C29A", "$description": "Pêche un ton plus foncé, pour le survol (dérivée, absente de la charte CFDT)." },
+      "ambre": { "$value": "#F6A924", "$description": "Pantone 143C." },
+      "rose": { "$value": "#F2AAC8", "$description": "Pantone 203C." },
+      "lilas": { "$value": "#BB9AC4", "$description": "Pantone 2572C." },
+      "bordeaux": { "$value": "#6B3A3F", "$description": "Pantone 7630C. Carte bordeaux (texte blanc)." },
+      "brume": { "$value": "#DFE7EC", "$description": "Pantone 427." },
+      "lagon": { "$value": "#89CCCF", "$description": "Pantone 319C." },
+      "bleu": { "$value": "#6A85BE", "$description": "Pantone 2718C. Trop clair pour du texte blanc." },
+      "indigo": { "$value": "#474090", "$description": "Pantone 2746C. Carte indigo (texte blanc)." },
+      "petrole": { "$value": "#00455E", "$description": "Pantone 3035C. Carte pétrole (texte blanc)." },
+      "greige": { "$value": "#D4CBC7", "$description": "Pantone 401." },
+      "anis": { "$value": "#E4E039", "$description": "Pantone 394C." },
+      "vert": { "$value": "#AAC955", "$description": "Pantone 375C." },
+      "olive": { "$value": "#ADA34B", "$description": "Pantone 618C." },
+      "kaki": { "$value": "#59562F", "$description": "Pantone 450C." }
+    },
     "alpha": {
-      "orange-6": { "$value": "#E15C120F", "$description": "Orange à 6 % (fond teinté)." },
-      "orange-25": { "$value": "#E15C1240", "$description": "Orange à 25 % (bordure teintée)." },
+      "orange-6": { "$value": "#E7591C0F", "$description": "Orange à 6 % (fond teinté)." },
+      "orange-25": { "$value": "#E7591C40", "$description": "Orange à 25 % (bordure teintée)." },
       "black-45": { "$value": "#00000073" },
       "white-8": { "$value": "#FFFFFF14" }
     }

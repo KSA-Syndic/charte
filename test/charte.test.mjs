@@ -17,8 +17,8 @@ test('les trois sorties JS exposent les mêmes tokens', async () => {
   vm.runInNewContext(await readFile(dist('charte.iife.js'), 'utf8'), sandbox);
   assert.deepEqual(cjs.flat, esm.flat);
   assert.deepEqual({ ...sandbox.CharteSyndic.flat }, { ...esm.flat });
-  assert.equal(esm.default.get('color.primary.default'), '#E15C12');
-  assert.equal(esm.tokens.color.primary.default, '#E15C12');
+  assert.equal(esm.default.get('color.primary.default'), '#E7591C');
+  assert.equal(esm.tokens.color.primary.default, '#E7591C');
 });
 
 test('aucun alias non résolu', () => {
@@ -57,6 +57,24 @@ test('contrastes WCAG AA sur fond blanc', () => {
   for (const fond of ['color.button.secondary.background', 'color.button.secondary.hover'])
     assert.ok(esm.contrast(esm.get('color.button.secondary.text'), esm.get(fond)) >= 4.5, fond);
   assert.ok(esm.contrast(esm.get('color.button.secondary.border-hover'), bg) >= 3);
+  // Cartes : texte lisible sur chaque aplat, ombre décalée visible sur fond blanc.
+  for (const v of ['', '.peche', '.orange', '.indigo', '.bordeaux', '.petrole'])
+    assert.ok(esm.contrast(esm.get(`color.card${v}.text`), esm.get(`color.card${v}.background`)) >= 4.5, `carte${v}`);
+  assert.ok(esm.contrast(esm.get('color.card.shadow'), bg) >= 3);
+  // Encadré important : texte courant sur fond pêche.
+  assert.ok(esm.contrast(esm.get('color.text.default'), esm.get('color.primary.subtle')) >= 4.5);
+});
+
+test('orange officiel CFDT et composants', async () => {
+  assert.equal(esm.get('color.brand.orange'), '#E7591C');
+  assert.equal(esm.get('color.brand.logo'), esm.get('color.brand.orange'));
+  assert.equal(esm.get('radius.button'), '999px');
+  assert.equal(esm.get('radius.card'), '0');
+  assert.equal(esm.get('shadow.card'), '8px 8px 0 #3D434B');
+  const css = await readFile(dist('css/composants.css'), 'utf8');
+  const tokensCss = await readFile(dist('css/tokens.css'), 'utf8');
+  for (const [, ref] of css.matchAll(/var\((--charte-[\w-]+)\)/g))
+    if (!ref.startsWith('--charte-carte-')) assert.ok(tokensCss.includes(`${ref}:`), ref);
 });
 
 test('la couche interactifs reproduit exactement les valeurs actuelles du site', () => {
@@ -64,18 +82,19 @@ test('la couche interactifs reproduit exactement les valeurs actuelles du site',
   assert.deepEqual(interactifs.rows.filter((r) => r.changed).map((r) => r.name), []);
 });
 
-test('la couche simulateur garde l\'orange et les couleurs d\'état', () => {
+test('la couche simulateur garde l\'orange foncé et les couleurs d\'état', () => {
   const sim = ecarts().find((e) => e.key === 'simulateur');
-  const inchangees = ['--color-primary', '--color-primary-dark', '--color-primary-bg', '--color-link', '--color-success',
+  const inchangees = ['--color-primary-dark', '--color-success',
     '--color-warning', '--color-danger', '--border-radius', '--modal-shadow', '--transition-fast'];
   for (const n of inchangees) assert.equal(sim.rows.find((r) => r.name === n).changed, false, n);
 });
 
 test('thème Office : couleurs opaques et XML complet', async () => {
   const theme = JSON.parse(await readFile(dist('office/theme.json'), 'utf8'));
-  assert.equal(theme.scheme.accent1, 'E15C12');
+  assert.equal(theme.scheme.accent1, 'E7591C');
   assert.equal(theme.colors['color.primary.tint'].length, 6);
-  assert.deepEqual(theme.rgb['color.brand.orange'], [225, 92, 18]);
+  assert.deepEqual(theme.rgb['color.brand.orange'], [231, 89, 28]);
+  assert.equal(theme.fonts.body.office, 'Arial');
   assert.equal(theme.fontSizePt.md, 12);
   const xml = await readFile(dist('office/theme.xml'), 'utf8');
   for (const tag of ['dk1', 'lt1', 'dk2', 'lt2', 'accent1', 'accent2', 'accent3', 'accent4', 'accent5', 'accent6', 'hlink', 'folHlink']) {

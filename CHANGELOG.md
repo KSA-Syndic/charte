@@ -1,5 +1,26 @@
 # Journal des versions
 
+## 1.3.0 (2026-12-06)
+
+Essentiels de la charte graphique CFDT (2013) et du site cfdt.fr.
+
+- Orange officiel : `color.brand.orange` passe de #E15C12 à #E7591C (Pantone 166, l'orange du logo) ;
+  `color.brand.logo` en devient un alias, les teintes `alpha.orange-*` suivent. L'orange foncé
+  (#C04E0F), le texte orange et les boutons ne changent pas.
+- Couleurs d'accompagnement CFDT : `color.cfdt.*` (noir, pêche, ambre, rose, lilas, bordeaux, brume,
+  lagon, bleu, indigo, pétrole, greige, anis, vert, olive, kaki), plus `peche-fonce` pour les survols.
+- `color.primary.subtle` (pêche, opaque) : fond de l'encadré important (`--color-accent-important-tint`
+  de la couche hugo-book) et des boutons secondaires.
+- Boutons en pilule : `radius.button` passe à `radius.pill` ; le secondaire passe au fond pêche
+  (`color.button.secondary.*`). Mesures : `button.height`, `padding-x`, `padding-y`, `gap`, `spacing`, `icon`.
+- Cartes : `color.card.*` (blanche, pêche, orange, indigo, bordeaux, pétrole), `radius.card` (angles
+  droits), `shadow.card` et `shadow.card-hover` (ombre pleine décalée), `card.padding`, `gap`, `offset`, `lift`.
+- Encadrés : `radius.hint`, `hint.padding-x`, `padding-y`, `border-width`, `spacing`, et
+  `border.width.accent` (4 px).
+- Nouveau fichier `dist/css/composants.css` : classes `charte-bouton`, `charte-encadre`,
+  `charte-carte`, `charte-cartes`, `charte-titre-souligne`.
+- Bureautique : Arial au lieu de Calibri (police de remplacement de la charte CFDT).
+
 ## 1.2.1 (2026-12-06)
 
 - Retour aux angles droits : le simulateur garde `radius.none` et la couche hugo-book ne touche plus

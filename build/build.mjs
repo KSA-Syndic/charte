@@ -379,6 +379,8 @@ export async function build() {
     'css/fonts.css': fontsCss(),
     'css/charte.css': `${fontsCss()}\n${tokensCss()}`,
     'css/base.css': `/* ${banner('styles de base facultatifs (police, couleurs, liens, focus)')} */\n${await readFile(path.join(ROOT, 'src/base.css'), 'utf8')}`,
+    'css/composants.css': `/* ${banner('composants communs (boutons, encadrés, cartes)')} */
+${await readFile(path.join(ROOT, 'src/composants.css'), 'utf8')}`,
     ...Object.fromEntries(Object.keys(COMPAT).map((k) => [`css/compat/${k}.css`, compatCss(k)])),
     'scss/_tokens.scss': scss(),
     'index.js': esm(),

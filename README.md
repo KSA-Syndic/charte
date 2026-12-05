@@ -14,6 +14,7 @@ dépendance les traduit dans chaque format utile :
 | Polices + variables | `dist/css/charte.css` | le plus simple à charger |
 | Polices seules | `dist/css/fonts.css` | Inter, Inter Tight, IBM Plex Mono (OFL) |
 | Styles de base | `dist/css/base.css` | une page neuve (facultatif) |
+| Composants | `dist/css/composants.css` | boutons, encadrés, cartes, titre souligné (classes `charte-*`) |
 | Compatibilité | `dist/css/compat/*.css` | garder les noms de variables d'une app existante |
 | SCSS | `dist/scss/_tokens.scss` | Hugo Pipes, Sass |
 | JS (ESM, CJS, types) | `dist/index.js`, `index.cjs`, `index.d.ts` | Vue, Chart.js, jsPDF, Node |
@@ -27,12 +28,12 @@ Aperçu de toute la charte : ouvrir `index.html` (ou la page GitHub Pages du dé
 
 Deux niveaux :
 
-- les **primitives** (`color.brand.*`, `color.neutral.50` à `900`, `color.blue.*`…) : la palette brute ;
+- les **primitives** (`color.brand.*`, `color.cfdt.*`, `color.neutral.50` à `900`, `color.blue.*`…) : la palette brute ;
 - les **tokens sémantiques**, à utiliser dans les apps : `color.text.default`, `color.text.muted`,
   `color.background.*`, `color.border.*`, `color.primary.*` (orange CFDT), `color.link.*`, `color.nav.*` (menus),
-  `color.button.*` (boutons),
+  `color.button.*` (boutons), `color.card.*` (cartes),
   `color.success|warning|danger|info.*`, `color.chart.1` à `6`, `font.*`, `space.*`, `radius.*`,
-  `shadow.*`, `motion.*`, `size.*`.
+  `shadow.*`, `motion.*`, `size.*`, et les mesures des composants `button.*`, `hint.*`, `card.*`.
 
 Nom CSS : `--charte-` suivi du chemin avec des tirets, sans le `default` final.
 `color.text.default` devient `--charte-color-text`, `color.primary.strong` devient
@@ -48,10 +49,31 @@ Règles d'accessibilité vérifiées par les tests (WCAG AA sur fond blanc) :
 - exception, les menus : liens couleur du texte (`color.nav.text`), rubrique en cours soulignée en
   orange (`color.nav.active`).
 
-Boutons (`color.button.*`) : deux variantes, sur une hauteur de `size.target` (44 px), à angles
-droits (`radius.button`). Le principal (fond orange foncé, texte blanc) sert à l'action à faire dans un bloc ; les
-autres boutons sont secondaires (fond blanc, contour gris, contour orange au survol). Pas de bouton
-bleu : le bleu reste aux liens du texte.
+## Ce qui vient de la CFDT
+
+La charte reprend l'essentiel de la [charte graphique CFDT](https://www.cfdt.fr/upload/docs/application/pdf/2016-08/cfdt_charte_2_edition_bd.pdf)
+(2013, surtout faite pour l'imprimé) et du site cfdt.fr, en gardant l'identité de nos outils
+(Inter, liens bleus, contrastes AA, cibles de 44 px) :
+
+- **orange officiel** `color.brand.orange` #E7591C (Pantone 166), seule couleur d'identité ; le texte
+  et les boutons orange restent en orange foncé #C04E0F pour être lisibles ;
+- **couleurs d'accompagnement** `color.cfdt.*` (pêche, bordeaux, indigo, pétrole…), « réservées à un
+  usage secondaire » : fonds d'accent, aplats des cartes ;
+- **bureautique en Arial**, la police de remplacement de la charte CFDT (Gotham n'est pas libre) ;
+- **composants de cfdt.fr** (`dist/css/composants.css`) : boutons en pilule, cartes à angles droits
+  posées sur une ombre pleine décalée, aplats de couleur, titre souligné d'un trait orange.
+
+Boutons (`color.button.*`, `button.*`) : deux variantes, en pilule (`radius.button`), sur une hauteur
+de `button.height` (44 px). Le principal (fond orange foncé, texte blanc) sert à l'action à faire
+dans un bloc, avec au besoin une flèche dans une pastille ronde ; les autres boutons sont secondaires
+(fond pêche, contour orange au survol). Pas de bouton bleu : le bleu reste aux liens du texte.
+
+Encadrés (`hint.*`, `radius.hint`) : angles droits, fond teinté, barre de couleur de 4 px à gauche ;
+l'encadré important est pêche à barre orange.
+
+Cartes (`color.card.*`, `card.*`, `shadow.card`) : angles droits (`radius.card`), ombre pleine
+décalée de 8 px ; blanches à contour gris, ou en aplat pêche, orange, indigo, bordeaux ou pétrole.
+Une carte-lien se soulève au survol.
 
 ## Installer
 
@@ -111,9 +133,9 @@ ExcelJS), les mêmes en `[r, g, b]` (jsPDF), les tailles de police en points et 
 fichier `.thmx`.
 
 Les polices du web (Inter) ne sont pas installées sur la plupart des postes : le thème Office
-utilise Calibri (`$extensions["syndic.office"]` dans `tokens/typography.json`), comme les exports
-Word actuels du simulateur. Pour passer à Inter, l'installer sur chaque poste puis changer cette
-extension.
+utilise Arial (`$extensions["syndic.office"]` dans `tokens/typography.json`), la police de
+remplacement de la charte CFDT pour la bureautique. Pour passer à Inter, l'installer sur chaque
+poste puis changer cette extension.
 
 Exemple pptxgenjs :
 

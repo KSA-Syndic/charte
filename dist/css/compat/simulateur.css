@@ -1,13 +1,13 @@
-/* @ksa-syndic/charte 1.2.1 : compatibilité Simulateur CCNM (Classification_simulateur). Fichier généré par build/build.mjs, ne pas modifier.
+/* @ksa-syndic/charte 1.3.0 : compatibilité Simulateur CCNM (Classification_simulateur). Fichier généré par build/build.mjs, ne pas modifier.
    Garde les noms de variables de l'app (src/assets/styles/variables.css) et les fait pointer vers la charte.
    À charger après les styles de l'app. Écarts avec les valeurs d'avant : docs/ecarts.md */
 :root {
-  --color-primary: var(--charte-color-primary, #E15C12);
+  --color-primary: var(--charte-color-primary, #E7591C);
   --color-primary-dark: var(--charte-color-primary-strong, #C04E0F);
   --color-primary-light: var(--charte-color-primary-soft, #F4A261);
-  --color-primary-bg: var(--charte-color-primary-tint, rgba(225, 92, 18, 0.06));
-  --color-primary-border: var(--charte-color-primary-border, rgba(225, 92, 18, 0.25));
-  --color-link: var(--charte-color-primary, #E15C12);
+  --color-primary-bg: var(--charte-color-primary-tint, rgba(231, 89, 28, 0.06));
+  --color-primary-border: var(--charte-color-primary-border, rgba(231, 89, 28, 0.25));
+  --color-link: var(--charte-color-primary, #E7591C);
   --color-hyperlink: var(--charte-color-link, #1F4FB0);
   --color-hyperlink-hover: var(--charte-color-link-hover, #143D9A);
   --body-background: var(--charte-color-background, #FFFFFF);
@@ -29,7 +29,7 @@
   --color-warning: var(--charte-color-warning, #CA8A04);
   --color-danger: var(--charte-color-danger, #DC2626);
   --color-error: var(--charte-color-danger, #DC2626);
-  --color-info: var(--charte-color-primary, #E15C12);
+  --color-info: var(--charte-color-primary, #E7591C);
   --border-radius: var(--charte-radius-none, 0);
   --radius-md: var(--charte-radius-md, 8px);
   --modal-radius: var(--charte-radius-md, 8px);

@@ -54,6 +54,18 @@ servie depuis le sous-module) puis `compat/interactifs.css`.
 ```html
 <link rel="stylesheet" href="…/dist/css/charte.css">
 <link rel="stylesheet" href="…/dist/css/base.css">
+<link rel="stylesheet" href="…/dist/css/composants.css">
 ```
 
-et n'utiliser que les `--charte-*`.
+et n'utiliser que les `--charte-*` et les classes `charte-*` (boutons, encadrés, cartes).
+
+## Composants dans une app existante
+
+Une app qui a déjà ses classes (`.bouton`, `.book-btn`, `.book-hint`, `.book-card`…) les garde et
+les branche sur les tokens des composants plutôt que sur des valeurs écrites en dur :
+
+| Composant | Couleurs | Mesures | Forme |
+|---|---|---|---|
+| Bouton | `--charte-color-button-*` | `--charte-button-height`, `-padding-x`, `-padding-y`, `-gap`, `-spacing` | `--charte-radius-button` (pilule) |
+| Encadré | `--charte-color-{info,success,warning,danger}[-subtle]`, `--charte-color-primary-subtle` | `--charte-hint-padding-x`, `-padding-y`, `-border-width`, `-spacing` | `--charte-radius-hint` |
+| Carte | `--charte-color-card-*` | `--charte-card-padding`, `-gap`, `-lift` | `--charte-radius-card`, `--charte-shadow-card`, `--charte-shadow-card-hover` |

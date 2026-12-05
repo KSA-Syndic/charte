@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.2.1 : module ES. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.3.0 : module ES. Fichier généré par build/build.mjs, ne pas modifier.
 export const CSS_PREFIX = '--charte-';
 
 /** 'color.text.default' -> '--charte-color-text' (le dernier segment « default » est omis). */
@@ -54,11 +54,11 @@ export function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const version = "1.2.1";
+const version = "1.3.0";
 const flat = Object.freeze({
   "color.white": "#FFFFFF",
   "color.black": "#000000",
-  "color.brand.orange": "#E15C12",
+  "color.brand.orange": "#E7591C",
   "color.brand.orange-dark": "#C04E0F",
   "color.brand.orange-darker": "#A3430D",
   "color.brand.orange-light": "#F4A261",
@@ -88,8 +88,25 @@ const flat = Object.freeze({
   "color.red.100": "#FBE9EB",
   "color.red.600": "#DC2626",
   "color.red.700": "#C8102E",
-  "color.alpha.orange-6": "rgba(225, 92, 18, 0.06)",
-  "color.alpha.orange-25": "rgba(225, 92, 18, 0.25)",
+  "color.cfdt.noir": "#555554",
+  "color.cfdt.peche": "#FBD6B9",
+  "color.cfdt.peche-fonce": "#F7C29A",
+  "color.cfdt.ambre": "#F6A924",
+  "color.cfdt.rose": "#F2AAC8",
+  "color.cfdt.lilas": "#BB9AC4",
+  "color.cfdt.bordeaux": "#6B3A3F",
+  "color.cfdt.brume": "#DFE7EC",
+  "color.cfdt.lagon": "#89CCCF",
+  "color.cfdt.bleu": "#6A85BE",
+  "color.cfdt.indigo": "#474090",
+  "color.cfdt.petrole": "#00455E",
+  "color.cfdt.greige": "#D4CBC7",
+  "color.cfdt.anis": "#E4E039",
+  "color.cfdt.vert": "#AAC955",
+  "color.cfdt.olive": "#ADA34B",
+  "color.cfdt.kaki": "#59562F",
+  "color.alpha.orange-6": "rgba(231, 89, 28, 0.06)",
+  "color.alpha.orange-25": "rgba(231, 89, 28, 0.25)",
   "color.alpha.black-45": "rgba(0, 0, 0, 0.45)",
   "color.alpha.white-8": "rgba(255, 255, 255, 0.08)",
   "color.text.default": "#14171C",
@@ -105,24 +122,39 @@ const flat = Object.freeze({
   "color.border.subtle": "#EEF0F3",
   "color.border.strong": "#D5DAE1",
   "color.border.inverse": "rgba(255, 255, 255, 0.08)",
-  "color.primary.default": "#E15C12",
+  "color.primary.default": "#E7591C",
   "color.primary.strong": "#C04E0F",
   "color.primary.soft": "#F4A261",
-  "color.primary.tint": "rgba(225, 92, 18, 0.06)",
-  "color.primary.border": "rgba(225, 92, 18, 0.25)",
+  "color.primary.tint": "rgba(231, 89, 28, 0.06)",
+  "color.primary.subtle": "#FBD6B9",
+  "color.primary.border": "rgba(231, 89, 28, 0.25)",
   "color.link.default": "#1F4FB0",
   "color.link.hover": "#143D9A",
   "color.focus": "#1F4FB0",
   "color.nav.text": "#14171C",
-  "color.nav.active": "#E15C12",
+  "color.nav.active": "#E7591C",
   "color.button.primary.background": "#C04E0F",
   "color.button.primary.hover": "#A3430D",
   "color.button.primary.text": "#FFFFFF",
-  "color.button.secondary.background": "#FFFFFF",
-  "color.button.secondary.hover": "#F5F6F8",
-  "color.button.secondary.border": "#D5DAE1",
+  "color.button.secondary.background": "#FBD6B9",
+  "color.button.secondary.hover": "#F7C29A",
+  "color.button.secondary.border": "#FBD6B9",
   "color.button.secondary.border-hover": "#C04E0F",
   "color.button.secondary.text": "#14171C",
+  "color.card.background": "#FFFFFF",
+  "color.card.text": "#14171C",
+  "color.card.border": "#D5DAE1",
+  "color.card.shadow": "#3D434B",
+  "color.card.peche.background": "#FBD6B9",
+  "color.card.peche.text": "#14171C",
+  "color.card.orange.background": "#C04E0F",
+  "color.card.orange.text": "#FFFFFF",
+  "color.card.indigo.background": "#474090",
+  "color.card.indigo.text": "#FFFFFF",
+  "color.card.bordeaux.background": "#6B3A3F",
+  "color.card.bordeaux.text": "#FFFFFF",
+  "color.card.petrole.background": "#00455E",
+  "color.card.petrole.text": "#FFFFFF",
   "color.success.default": "#16A34A",
   "color.success.text": "#2E7D62",
   "color.success.subtle": "#E7F3EE",
@@ -136,12 +168,26 @@ const flat = Object.freeze({
   "color.info.text": "#1F4FB0",
   "color.info.subtle": "#E8EFFA",
   "color.overlay.backdrop": "rgba(0, 0, 0, 0.45)",
-  "color.chart.1": "#E15C12",
+  "color.chart.1": "#E7591C",
   "color.chart.2": "#1F5FBF",
   "color.chart.3": "#2E7D62",
   "color.chart.4": "#C8102E",
   "color.chart.5": "#B8891A",
   "color.chart.6": "#5B6370",
+  "button.height": "44px",
+  "button.padding-x": "1.5rem",
+  "button.padding-y": "0.25rem",
+  "button.gap": "0.5rem",
+  "button.spacing": "0.5rem",
+  "button.icon": "28px",
+  "hint.padding-x": "1rem",
+  "hint.padding-y": "0.5rem",
+  "hint.border-width": "4px",
+  "hint.spacing": "1rem",
+  "card.padding": "1.5rem",
+  "card.gap": "1.5rem",
+  "card.offset": "8px",
+  "card.lift": "4px",
   "space.xs": "0.25rem",
   "space.sm": "0.5rem",
   "space.md": "1rem",
@@ -153,11 +199,16 @@ const flat = Object.freeze({
   "radius.md": "8px",
   "radius.lg": "10px",
   "radius.pill": "999px",
-  "radius.button": "0",
+  "radius.button": "999px",
+  "radius.card": "0",
+  "radius.hint": "0",
   "border.width.default": "1px",
   "border.width.strong": "2px",
+  "border.width.accent": "4px",
   "shadow.modal": "0 8px 32px rgba(0, 0, 0, 0.18)",
   "shadow.tooltip": "0 6px 20px rgba(0, 0, 0, 0.28)",
+  "shadow.card": "8px 8px 0 #3D434B",
+  "shadow.card-hover": "12px 12px 0 #3D434B",
   "shadow.popover": "0 10px 24px rgba(20, 23, 28, 0.25)",
   "motion.duration.fast": "120ms",
   "motion.duration.normal": "200ms",
@@ -190,7 +241,7 @@ const tokens = {
     "white": "#FFFFFF",
     "black": "#000000",
     "brand": {
-      "orange": "#E15C12",
+      "orange": "#E7591C",
       "orange-dark": "#C04E0F",
       "orange-darker": "#A3430D",
       "orange-light": "#F4A261",
@@ -231,9 +282,28 @@ const tokens = {
       "600": "#DC2626",
       "700": "#C8102E"
     },
+    "cfdt": {
+      "noir": "#555554",
+      "peche": "#FBD6B9",
+      "peche-fonce": "#F7C29A",
+      "ambre": "#F6A924",
+      "rose": "#F2AAC8",
+      "lilas": "#BB9AC4",
+      "bordeaux": "#6B3A3F",
+      "brume": "#DFE7EC",
+      "lagon": "#89CCCF",
+      "bleu": "#6A85BE",
+      "indigo": "#474090",
+      "petrole": "#00455E",
+      "greige": "#D4CBC7",
+      "anis": "#E4E039",
+      "vert": "#AAC955",
+      "olive": "#ADA34B",
+      "kaki": "#59562F"
+    },
     "alpha": {
-      "orange-6": "rgba(225, 92, 18, 0.06)",
-      "orange-25": "rgba(225, 92, 18, 0.25)",
+      "orange-6": "rgba(231, 89, 28, 0.06)",
+      "orange-25": "rgba(231, 89, 28, 0.25)",
       "black-45": "rgba(0, 0, 0, 0.45)",
       "white-8": "rgba(255, 255, 255, 0.08)"
     },
@@ -257,11 +327,12 @@ const tokens = {
       "inverse": "rgba(255, 255, 255, 0.08)"
     },
     "primary": {
-      "default": "#E15C12",
+      "default": "#E7591C",
       "strong": "#C04E0F",
       "soft": "#F4A261",
-      "tint": "rgba(225, 92, 18, 0.06)",
-      "border": "rgba(225, 92, 18, 0.25)"
+      "tint": "rgba(231, 89, 28, 0.06)",
+      "subtle": "#FBD6B9",
+      "border": "rgba(231, 89, 28, 0.25)"
     },
     "link": {
       "default": "#1F4FB0",
@@ -270,7 +341,7 @@ const tokens = {
     "focus": "#1F4FB0",
     "nav": {
       "text": "#14171C",
-      "active": "#E15C12"
+      "active": "#E7591C"
     },
     "button": {
       "primary": {
@@ -279,11 +350,37 @@ const tokens = {
         "text": "#FFFFFF"
       },
       "secondary": {
-        "background": "#FFFFFF",
-        "hover": "#F5F6F8",
-        "border": "#D5DAE1",
+        "background": "#FBD6B9",
+        "hover": "#F7C29A",
+        "border": "#FBD6B9",
         "border-hover": "#C04E0F",
         "text": "#14171C"
+      }
+    },
+    "card": {
+      "background": "#FFFFFF",
+      "text": "#14171C",
+      "border": "#D5DAE1",
+      "shadow": "#3D434B",
+      "peche": {
+        "background": "#FBD6B9",
+        "text": "#14171C"
+      },
+      "orange": {
+        "background": "#C04E0F",
+        "text": "#FFFFFF"
+      },
+      "indigo": {
+        "background": "#474090",
+        "text": "#FFFFFF"
+      },
+      "bordeaux": {
+        "background": "#6B3A3F",
+        "text": "#FFFFFF"
+      },
+      "petrole": {
+        "background": "#00455E",
+        "text": "#FFFFFF"
       }
     },
     "success": {
@@ -310,13 +407,33 @@ const tokens = {
       "backdrop": "rgba(0, 0, 0, 0.45)"
     },
     "chart": {
-      "1": "#E15C12",
+      "1": "#E7591C",
       "2": "#1F5FBF",
       "3": "#2E7D62",
       "4": "#C8102E",
       "5": "#B8891A",
       "6": "#5B6370"
     }
+  },
+  "button": {
+    "height": "44px",
+    "padding-x": "1.5rem",
+    "padding-y": "0.25rem",
+    "gap": "0.5rem",
+    "spacing": "0.5rem",
+    "icon": "28px"
+  },
+  "hint": {
+    "padding-x": "1rem",
+    "padding-y": "0.5rem",
+    "border-width": "4px",
+    "spacing": "1rem"
+  },
+  "card": {
+    "padding": "1.5rem",
+    "gap": "1.5rem",
+    "offset": "8px",
+    "lift": "4px"
   },
   "space": {
     "xs": "0.25rem",
@@ -332,17 +449,22 @@ const tokens = {
     "md": "8px",
     "lg": "10px",
     "pill": "999px",
-    "button": "0"
+    "button": "999px",
+    "card": "0",
+    "hint": "0"
   },
   "border": {
     "width": {
       "default": "1px",
-      "strong": "2px"
+      "strong": "2px",
+      "accent": "4px"
     }
   },
   "shadow": {
     "modal": "0 8px 32px rgba(0, 0, 0, 0.18)",
     "tooltip": "0 6px 20px rgba(0, 0, 0, 0.28)",
+    "card": "8px 8px 0 #3D434B",
+    "card-hover": "12px 12px 0 #3D434B",
     "popover": "0 10px 24px rgba(20, 23, 28, 0.25)"
   },
   "motion": {
@@ -391,13 +513,13 @@ const tokens = {
 };
 const office = {
   "name": "Charte KSA Syndic",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
     "dk2": "2B313A",
     "lt2": "F5F6F8",
-    "accent1": "E15C12",
+    "accent1": "E7591C",
     "accent2": "1F5FBF",
     "accent3": "2E7D62",
     "accent4": "C8102E",
@@ -409,7 +531,7 @@ const office = {
   "colors": {
     "color.white": "FFFFFF",
     "color.black": "000000",
-    "color.brand.orange": "E15C12",
+    "color.brand.orange": "E7591C",
     "color.brand.orange-dark": "C04E0F",
     "color.brand.orange-darker": "A3430D",
     "color.brand.orange-light": "F4A261",
@@ -439,8 +561,25 @@ const office = {
     "color.red.100": "FBE9EB",
     "color.red.600": "DC2626",
     "color.red.700": "C8102E",
-    "color.alpha.orange-6": "FDF5F1",
-    "color.alpha.orange-25": "F7D6C4",
+    "color.cfdt.noir": "555554",
+    "color.cfdt.peche": "FBD6B9",
+    "color.cfdt.peche-fonce": "F7C29A",
+    "color.cfdt.ambre": "F6A924",
+    "color.cfdt.rose": "F2AAC8",
+    "color.cfdt.lilas": "BB9AC4",
+    "color.cfdt.bordeaux": "6B3A3F",
+    "color.cfdt.brume": "DFE7EC",
+    "color.cfdt.lagon": "89CCCF",
+    "color.cfdt.bleu": "6A85BE",
+    "color.cfdt.indigo": "474090",
+    "color.cfdt.petrole": "00455E",
+    "color.cfdt.greige": "D4CBC7",
+    "color.cfdt.anis": "E4E039",
+    "color.cfdt.vert": "AAC955",
+    "color.cfdt.olive": "ADA34B",
+    "color.cfdt.kaki": "59562F",
+    "color.alpha.orange-6": "FEF5F2",
+    "color.alpha.orange-25": "F9D5C6",
     "color.alpha.black-45": "8C8C8C",
     "color.alpha.white-8": "FFFFFF",
     "color.text.default": "14171C",
@@ -456,24 +595,39 @@ const office = {
     "color.border.subtle": "EEF0F3",
     "color.border.strong": "D5DAE1",
     "color.border.inverse": "FFFFFF",
-    "color.primary.default": "E15C12",
+    "color.primary.default": "E7591C",
     "color.primary.strong": "C04E0F",
     "color.primary.soft": "F4A261",
-    "color.primary.tint": "FDF5F1",
-    "color.primary.border": "F7D6C4",
+    "color.primary.tint": "FEF5F2",
+    "color.primary.subtle": "FBD6B9",
+    "color.primary.border": "F9D5C6",
     "color.link.default": "1F4FB0",
     "color.link.hover": "143D9A",
     "color.focus": "1F4FB0",
     "color.nav.text": "14171C",
-    "color.nav.active": "E15C12",
+    "color.nav.active": "E7591C",
     "color.button.primary.background": "C04E0F",
     "color.button.primary.hover": "A3430D",
     "color.button.primary.text": "FFFFFF",
-    "color.button.secondary.background": "FFFFFF",
-    "color.button.secondary.hover": "F5F6F8",
-    "color.button.secondary.border": "D5DAE1",
+    "color.button.secondary.background": "FBD6B9",
+    "color.button.secondary.hover": "F7C29A",
+    "color.button.secondary.border": "FBD6B9",
     "color.button.secondary.border-hover": "C04E0F",
     "color.button.secondary.text": "14171C",
+    "color.card.background": "FFFFFF",
+    "color.card.text": "14171C",
+    "color.card.border": "D5DAE1",
+    "color.card.shadow": "3D434B",
+    "color.card.peche.background": "FBD6B9",
+    "color.card.peche.text": "14171C",
+    "color.card.orange.background": "C04E0F",
+    "color.card.orange.text": "FFFFFF",
+    "color.card.indigo.background": "474090",
+    "color.card.indigo.text": "FFFFFF",
+    "color.card.bordeaux.background": "6B3A3F",
+    "color.card.bordeaux.text": "FFFFFF",
+    "color.card.petrole.background": "00455E",
+    "color.card.petrole.text": "FFFFFF",
     "color.success.default": "16A34A",
     "color.success.text": "2E7D62",
     "color.success.subtle": "E7F3EE",
@@ -487,7 +641,7 @@ const office = {
     "color.info.text": "1F4FB0",
     "color.info.subtle": "E8EFFA",
     "color.overlay.backdrop": "8C8C8C",
-    "color.chart.1": "E15C12",
+    "color.chart.1": "E7591C",
     "color.chart.2": "1F5FBF",
     "color.chart.3": "2E7D62",
     "color.chart.4": "C8102E",
@@ -506,9 +660,9 @@ const office = {
       0
     ],
     "color.brand.orange": [
-      225,
-      92,
-      18
+      231,
+      89,
+      28
     ],
     "color.brand.orange-dark": [
       192,
@@ -655,15 +809,100 @@ const office = {
       16,
       46
     ],
+    "color.cfdt.noir": [
+      85,
+      85,
+      84
+    ],
+    "color.cfdt.peche": [
+      251,
+      214,
+      185
+    ],
+    "color.cfdt.peche-fonce": [
+      247,
+      194,
+      154
+    ],
+    "color.cfdt.ambre": [
+      246,
+      169,
+      36
+    ],
+    "color.cfdt.rose": [
+      242,
+      170,
+      200
+    ],
+    "color.cfdt.lilas": [
+      187,
+      154,
+      196
+    ],
+    "color.cfdt.bordeaux": [
+      107,
+      58,
+      63
+    ],
+    "color.cfdt.brume": [
+      223,
+      231,
+      236
+    ],
+    "color.cfdt.lagon": [
+      137,
+      204,
+      207
+    ],
+    "color.cfdt.bleu": [
+      106,
+      133,
+      190
+    ],
+    "color.cfdt.indigo": [
+      71,
+      64,
+      144
+    ],
+    "color.cfdt.petrole": [
+      0,
+      69,
+      94
+    ],
+    "color.cfdt.greige": [
+      212,
+      203,
+      199
+    ],
+    "color.cfdt.anis": [
+      228,
+      224,
+      57
+    ],
+    "color.cfdt.vert": [
+      170,
+      201,
+      85
+    ],
+    "color.cfdt.olive": [
+      173,
+      163,
+      75
+    ],
+    "color.cfdt.kaki": [
+      89,
+      86,
+      47
+    ],
     "color.alpha.orange-6": [
-      253,
+      254,
       245,
-      241
+      242
     ],
     "color.alpha.orange-25": [
-      247,
-      214,
-      196
+      249,
+      213,
+      198
     ],
     "color.alpha.black-45": [
       140,
@@ -741,9 +980,9 @@ const office = {
       255
     ],
     "color.primary.default": [
-      225,
-      92,
-      18
+      231,
+      89,
+      28
     ],
     "color.primary.strong": [
       192,
@@ -756,14 +995,19 @@ const office = {
       97
     ],
     "color.primary.tint": [
-      253,
+      254,
       245,
-      241
+      242
+    ],
+    "color.primary.subtle": [
+      251,
+      214,
+      185
     ],
     "color.primary.border": [
-      247,
-      214,
-      196
+      249,
+      213,
+      198
     ],
     "color.link.default": [
       31,
@@ -786,9 +1030,9 @@ const office = {
       28
     ],
     "color.nav.active": [
-      225,
-      92,
-      18
+      231,
+      89,
+      28
     ],
     "color.button.primary.background": [
       192,
@@ -806,19 +1050,19 @@ const office = {
       255
     ],
     "color.button.secondary.background": [
-      255,
-      255,
-      255
+      251,
+      214,
+      185
     ],
     "color.button.secondary.hover": [
-      245,
-      246,
-      248
+      247,
+      194,
+      154
     ],
     "color.button.secondary.border": [
-      213,
-      218,
-      225
+      251,
+      214,
+      185
     ],
     "color.button.secondary.border-hover": [
       192,
@@ -829,6 +1073,76 @@ const office = {
       20,
       23,
       28
+    ],
+    "color.card.background": [
+      255,
+      255,
+      255
+    ],
+    "color.card.text": [
+      20,
+      23,
+      28
+    ],
+    "color.card.border": [
+      213,
+      218,
+      225
+    ],
+    "color.card.shadow": [
+      61,
+      67,
+      75
+    ],
+    "color.card.peche.background": [
+      251,
+      214,
+      185
+    ],
+    "color.card.peche.text": [
+      20,
+      23,
+      28
+    ],
+    "color.card.orange.background": [
+      192,
+      78,
+      15
+    ],
+    "color.card.orange.text": [
+      255,
+      255,
+      255
+    ],
+    "color.card.indigo.background": [
+      71,
+      64,
+      144
+    ],
+    "color.card.indigo.text": [
+      255,
+      255,
+      255
+    ],
+    "color.card.bordeaux.background": [
+      107,
+      58,
+      63
+    ],
+    "color.card.bordeaux.text": [
+      255,
+      255,
+      255
+    ],
+    "color.card.petrole.background": [
+      0,
+      69,
+      94
+    ],
+    "color.card.petrole.text": [
+      255,
+      255,
+      255
     ],
     "color.success.default": [
       22,
@@ -896,9 +1210,9 @@ const office = {
       140
     ],
     "color.chart.1": [
-      225,
-      92,
-      18
+      231,
+      89,
+      28
     ],
     "color.chart.2": [
       31,
@@ -927,7 +1241,7 @@ const office = {
     ]
   },
   "chart": [
-    "E15C12",
+    "E7591C",
     "1F5FBF",
     "2E7D62",
     "C8102E",
@@ -937,12 +1251,12 @@ const office = {
   "fonts": {
     "heading": {
       "family": "Inter Tight",
-      "office": "Calibri",
+      "office": "Arial",
       "stack": "\"Inter Tight\", \"Inter\", system-ui, sans-serif"
     },
     "body": {
       "family": "Inter",
-      "office": "Calibri",
+      "office": "Arial",
       "stack": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", \"Roboto\", sans-serif"
     },
     "mono": {

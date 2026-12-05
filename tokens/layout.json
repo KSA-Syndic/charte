@@ -10,18 +10,21 @@
   },
   "radius": {
     "$type": "dimension",
-    "none": { "$value": { "value": 0, "unit": "px" }, "$description": "Angles droits : boutons, encadrés, blocs et champs du simulateur." },
+    "none": { "$value": { "value": 0, "unit": "px" }, "$description": "Angles droits : cartes, encadrés, blocs et champs du simulateur." },
     "sm": { "$value": { "value": 6, "unit": "px" } },
     "md": { "$value": { "value": 8, "unit": "px" }, "$description": "Fenêtres modales." },
-    "lg": { "$value": { "value": 10, "unit": "px" }, "$description": "Cartes et bulles des pages interactives." },
-    "pill": { "$value": { "value": 999, "unit": "px" }, "$description": "Badges." },
-    "button": { "$value": "{radius.none}", "$description": "Boutons : angles droits, comme le simulateur." }
+    "lg": { "$value": { "value": 10, "unit": "px" }, "$description": "Bulles des pages interactives." },
+    "pill": { "$value": { "value": 999, "unit": "px" }, "$description": "Badges, boutons." },
+    "button": { "$value": "{radius.pill}", "$description": "Boutons : en pilule, comme cfdt.fr." },
+    "card": { "$value": "{radius.none}", "$description": "Cartes : angles droits, posées sur leur ombre décalée (shadow.card)." },
+    "hint": { "$value": "{radius.none}", "$description": "Encadrés (hint, alertes) : angles droits, barre de couleur à gauche." }
   },
   "border": {
     "width": {
       "$type": "dimension",
       "default": { "$value": { "value": 1, "unit": "px" } },
-      "strong": { "$value": { "value": 2, "unit": "px" } }
+      "strong": { "$value": { "value": 2, "unit": "px" } },
+      "accent": { "$value": { "value": 4, "unit": "px" }, "$description": "Barre de couleur à gauche d'un encadré, trait sous un titre." }
     }
   },
   "shadow": {
@@ -31,6 +34,14 @@
     },
     "tooltip": {
       "$value": { "color": "#00000047", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 6, "unit": "px" }, "blur": { "value": 20, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }
+    },
+    "card": {
+      "$description": "Ombre pleine décalée sous une carte : effet de superposition de cfdt.fr.",
+      "$value": { "color": "{color.card.shadow}", "offsetX": "{card.offset}", "offsetY": "{card.offset}", "blur": { "value": 0, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }
+    },
+    "card-hover": {
+      "$description": "Carte cliquable au survol : elle se soulève de card.lift (transform), son ombre s'allonge d'autant.",
+      "$value": { "color": "{color.card.shadow}", "offsetX": { "value": 12, "unit": "px" }, "offsetY": { "value": 12, "unit": "px" }, "blur": { "value": 0, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }
     },
     "popover": {
       "$value": { "color": "#14171C40", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 10, "unit": "px" }, "blur": { "value": 24, "unit": "px" }, "spread": { "value": 0, "unit": "px" } }

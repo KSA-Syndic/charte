@@ -1,20 +1,20 @@
 # Écarts entre les apps et la charte
 
-Généré par `npm run build` (version 1.2.1). Pour chaque couche de compatibilité, la valeur que l'app
+Généré par `npm run build` (version 1.3.0). Pour chaque couche de compatibilité, la valeur que l'app
 utilisait avant et celle que la charte lui donne. « nouvelle » : variable utilisée par l'app mais jamais définie.
 
 ## Simulateur CCNM (Classification_simulateur)
 
-Fichier : `dist/css/compat/simulateur.css`. 13 valeur(s) modifiée(s) sur 43.
+Fichier : `dist/css/compat/simulateur.css`. 18 valeur(s) modifiée(s) sur 43.
 
 | Variable | Token | Avant | Charte | |
 |---|---|---|---|---|
-| `--color-primary` | `color.primary.default` | `#e15c12` | `#E15C12` | identique |
+| `--color-primary` | `color.primary.default` | `#e15c12` | `#E7591C` | modifiée |
 | `--color-primary-dark` | `color.primary.strong` | `#c04e0f` | `#C04E0F` | identique |
 | `--color-primary-light` | `color.primary.soft` | `#f4a261` | `#F4A261` | identique |
-| `--color-primary-bg` | `color.primary.tint` | `rgba(225, 92, 18, 0.06)` | `rgba(225, 92, 18, 0.06)` | identique |
-| `--color-primary-border` | `color.primary.border` | `rgba(225, 92, 18, 0.25)` | `rgba(225, 92, 18, 0.25)` | identique |
-| `--color-link` | `color.primary.default` | `#e15c12` | `#E15C12` | identique |
+| `--color-primary-bg` | `color.primary.tint` | `rgba(225, 92, 18, 0.06)` | `rgba(231, 89, 28, 0.06)` | modifiée |
+| `--color-primary-border` | `color.primary.border` | `rgba(225, 92, 18, 0.25)` | `rgba(231, 89, 28, 0.25)` | modifiée |
+| `--color-link` | `color.primary.default` | `#e15c12` | `#E7591C` | modifiée |
 | `--color-hyperlink` | `color.link.default` | `#1a0dab` | `#1F4FB0` | modifiée |
 | `--color-hyperlink-hover` | `color.link.hover` | `#143d9a` | `#143D9A` | identique |
 | `--body-background` | `color.background.default` | `#ffffff` | `#FFFFFF` | identique |
@@ -36,7 +36,7 @@ Fichier : `dist/css/compat/simulateur.css`. 13 valeur(s) modifiée(s) sur 43.
 | `--color-warning` | `color.warning.default` | `#ca8a04` | `#CA8A04` | identique |
 | `--color-danger` | `color.danger.default` | `#dc2626` | `#DC2626` | identique |
 | `--color-error` | `color.danger.default` |  | `#DC2626` | nouvelle |
-| `--color-info` | `color.primary.default` | `#e15c12` | `#E15C12` | identique |
+| `--color-info` | `color.primary.default` | `#e15c12` | `#E7591C` | modifiée |
 | `--border-radius` | `radius.none` | `0px` | `0` | identique |
 | `--radius-md` | `radius.md` | `8px` | `8px` | identique |
 | `--modal-radius` | `radius.md` | `8px` | `8px` | identique |
@@ -76,8 +76,8 @@ Fichier : `dist/css/compat/hugo-book.css`. 24 valeur(s) modifiée(s) sur 25.
 | `--color-accent-tip-tint` | `color.success.subtle` | `rgba(59, 173, 59, 0.1)` | `#E7F3EE` | modifiée |
 | `--color-accent-success` | `color.success.default` | `#3bad3b` | `#16A34A` | modifiée |
 | `--color-accent-success-tint` | `color.success.subtle` | `rgba(59, 173, 59, 0.1)` | `#E7F3EE` | modifiée |
-| `--color-accent-important` | `color.primary.default` | `#8144dd` | `#E15C12` | modifiée |
-| `--color-accent-important-tint` | `color.primary.tint` | `rgba(129, 68, 221, 0.1)` | `rgba(225, 92, 18, 0.06)` | modifiée |
+| `--color-accent-important` | `color.primary.default` | `#8144dd` | `#E7591C` | modifiée |
+| `--color-accent-important-tint` | `color.primary.subtle` | `rgba(129, 68, 221, 0.1)` | `#FBD6B9` | modifiée |
 | `--color-accent-warning` | `color.warning.default` | `#f59e42` | `#CA8A04` | modifiée |
 | `--color-accent-warning-tint` | `color.warning.subtle` | `rgba(245, 158, 66, 0.1)` | `#FDEBC8` | modifiée |
 | `--color-accent-caution` | `color.danger.default` | `#d84747` | `#DC2626` | modifiée |

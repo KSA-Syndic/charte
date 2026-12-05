@@ -1,18 +1,18 @@
-/* @ksa-syndic/charte 1.2.1 : polices auto-hébergées, licence OFL (fonts/OFL.txt). Fichier généré par build/build.mjs, ne pas modifier. */
+/* @ksa-syndic/charte 1.3.0 : polices auto-hébergées, licence OFL (fonts/OFL.txt). Fichier généré par build/build.mjs, ne pas modifier. */
 @font-face { font-family: "Inter"; src: url("../../fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Inter Tight"; src: url("../../fonts/inter-tight.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "IBM Plex Mono"; src: url("../../fonts/ibm-plex-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "IBM Plex Mono"; src: url("../../fonts/ibm-plex-mono-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 
-/* @ksa-syndic/charte 1.2.1 : variables CSS de la charte. Fichier généré par build/build.mjs, ne pas modifier. */
+/* @ksa-syndic/charte 1.3.0 : variables CSS de la charte. Fichier généré par build/build.mjs, ne pas modifier. */
 :root {
   --charte-color-white: #FFFFFF;
   --charte-color-black: #000000;
-  --charte-color-brand-orange: #E15C12;
+  --charte-color-brand-orange: #E7591C;
   --charte-color-brand-orange-dark: #C04E0F;
   --charte-color-brand-orange-darker: #A3430D;
   --charte-color-brand-orange-light: #F4A261;
-  --charte-color-brand-logo: #E7591C;
+  --charte-color-brand-logo: var(--charte-color-brand-orange);
   --charte-color-neutral-50: #F5F6F8;
   --charte-color-neutral-100: #F2F4F7;
   --charte-color-neutral-150: #EEF0F3;
@@ -38,8 +38,25 @@
   --charte-color-red-100: #FBE9EB;
   --charte-color-red-600: #DC2626;
   --charte-color-red-700: #C8102E;
-  --charte-color-alpha-orange-6: rgba(225, 92, 18, 0.06);
-  --charte-color-alpha-orange-25: rgba(225, 92, 18, 0.25);
+  --charte-color-cfdt-noir: #555554;
+  --charte-color-cfdt-peche: #FBD6B9;
+  --charte-color-cfdt-peche-fonce: #F7C29A;
+  --charte-color-cfdt-ambre: #F6A924;
+  --charte-color-cfdt-rose: #F2AAC8;
+  --charte-color-cfdt-lilas: #BB9AC4;
+  --charte-color-cfdt-bordeaux: #6B3A3F;
+  --charte-color-cfdt-brume: #DFE7EC;
+  --charte-color-cfdt-lagon: #89CCCF;
+  --charte-color-cfdt-bleu: #6A85BE;
+  --charte-color-cfdt-indigo: #474090;
+  --charte-color-cfdt-petrole: #00455E;
+  --charte-color-cfdt-greige: #D4CBC7;
+  --charte-color-cfdt-anis: #E4E039;
+  --charte-color-cfdt-vert: #AAC955;
+  --charte-color-cfdt-olive: #ADA34B;
+  --charte-color-cfdt-kaki: #59562F;
+  --charte-color-alpha-orange-6: rgba(231, 89, 28, 0.06);
+  --charte-color-alpha-orange-25: rgba(231, 89, 28, 0.25);
   --charte-color-alpha-black-45: rgba(0, 0, 0, 0.45);
   --charte-color-alpha-white-8: rgba(255, 255, 255, 0.08);
   --charte-color-text: var(--charte-color-neutral-900);
@@ -59,6 +76,7 @@
   --charte-color-primary-strong: var(--charte-color-brand-orange-dark);
   --charte-color-primary-soft: var(--charte-color-brand-orange-light);
   --charte-color-primary-tint: var(--charte-color-alpha-orange-6);
+  --charte-color-primary-subtle: var(--charte-color-cfdt-peche);
   --charte-color-primary-border: var(--charte-color-alpha-orange-25);
   --charte-color-link: var(--charte-color-blue-700);
   --charte-color-link-hover: var(--charte-color-blue-800);
@@ -68,11 +86,25 @@
   --charte-color-button-primary-background: var(--charte-color-brand-orange-dark);
   --charte-color-button-primary-hover: var(--charte-color-brand-orange-darker);
   --charte-color-button-primary-text: var(--charte-color-white);
-  --charte-color-button-secondary-background: var(--charte-color-white);
-  --charte-color-button-secondary-hover: var(--charte-color-neutral-50);
-  --charte-color-button-secondary-border: var(--charte-color-neutral-300);
+  --charte-color-button-secondary-background: var(--charte-color-cfdt-peche);
+  --charte-color-button-secondary-hover: var(--charte-color-cfdt-peche-fonce);
+  --charte-color-button-secondary-border: var(--charte-color-cfdt-peche);
   --charte-color-button-secondary-border-hover: var(--charte-color-brand-orange-dark);
   --charte-color-button-secondary-text: var(--charte-color-neutral-900);
+  --charte-color-card-background: var(--charte-color-white);
+  --charte-color-card-text: var(--charte-color-neutral-900);
+  --charte-color-card-border: var(--charte-color-neutral-300);
+  --charte-color-card-shadow: var(--charte-color-neutral-700);
+  --charte-color-card-peche-background: var(--charte-color-cfdt-peche);
+  --charte-color-card-peche-text: var(--charte-color-neutral-900);
+  --charte-color-card-orange-background: var(--charte-color-brand-orange-dark);
+  --charte-color-card-orange-text: var(--charte-color-white);
+  --charte-color-card-indigo-background: var(--charte-color-cfdt-indigo);
+  --charte-color-card-indigo-text: var(--charte-color-white);
+  --charte-color-card-bordeaux-background: var(--charte-color-cfdt-bordeaux);
+  --charte-color-card-bordeaux-text: var(--charte-color-white);
+  --charte-color-card-petrole-background: var(--charte-color-cfdt-petrole);
+  --charte-color-card-petrole-text: var(--charte-color-white);
   --charte-color-success: var(--charte-color-green-600);
   --charte-color-success-text: var(--charte-color-green-700);
   --charte-color-success-subtle: var(--charte-color-green-100);
@@ -92,6 +124,20 @@
   --charte-color-chart-4: var(--charte-color-red-700);
   --charte-color-chart-5: var(--charte-color-yellow-700);
   --charte-color-chart-6: var(--charte-color-neutral-600);
+  --charte-button-height: var(--charte-size-target);
+  --charte-button-padding-x: var(--charte-space-lg);
+  --charte-button-padding-y: var(--charte-space-xs);
+  --charte-button-gap: var(--charte-space-sm);
+  --charte-button-spacing: var(--charte-space-sm);
+  --charte-button-icon: 28px;
+  --charte-hint-padding-x: var(--charte-space-md);
+  --charte-hint-padding-y: var(--charte-space-sm);
+  --charte-hint-border-width: var(--charte-border-width-accent);
+  --charte-hint-spacing: var(--charte-space-md);
+  --charte-card-padding: var(--charte-space-lg);
+  --charte-card-gap: var(--charte-space-lg);
+  --charte-card-offset: 8px;
+  --charte-card-lift: 4px;
   --charte-space-xs: 0.25rem;
   --charte-space-sm: 0.5rem;
   --charte-space-md: 1rem;
@@ -103,11 +149,16 @@
   --charte-radius-md: 8px;
   --charte-radius-lg: 10px;
   --charte-radius-pill: 999px;
-  --charte-radius-button: var(--charte-radius-none);
+  --charte-radius-button: var(--charte-radius-pill);
+  --charte-radius-card: var(--charte-radius-none);
+  --charte-radius-hint: var(--charte-radius-none);
   --charte-border-width: 1px;
   --charte-border-width-strong: 2px;
+  --charte-border-width-accent: 4px;
   --charte-shadow-modal: 0 8px 32px rgba(0, 0, 0, 0.18);
   --charte-shadow-tooltip: 0 6px 20px rgba(0, 0, 0, 0.28);
+  --charte-shadow-card: 8px 8px 0 #3D434B;
+  --charte-shadow-card-hover: 12px 12px 0 #3D434B;
   --charte-shadow-popover: 0 10px 24px rgba(20, 23, 28, 0.25);
   --charte-motion-duration-fast: 120ms;
   --charte-motion-duration-normal: 200ms;
