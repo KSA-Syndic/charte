@@ -1,9 +1,10 @@
-// @ksa-syndic/charte 1.1.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.2.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
 export type TokenPath =
   | "color.white"
   | "color.black"
   | "color.brand.orange"
   | "color.brand.orange-dark"
+  | "color.brand.orange-darker"
   | "color.brand.orange-light"
   | "color.brand.logo"
   | "color.neutral.50"
@@ -58,6 +59,14 @@ export type TokenPath =
   | "color.focus"
   | "color.nav.text"
   | "color.nav.active"
+  | "color.button.primary.background"
+  | "color.button.primary.hover"
+  | "color.button.primary.text"
+  | "color.button.secondary.background"
+  | "color.button.secondary.hover"
+  | "color.button.secondary.border"
+  | "color.button.secondary.border-hover"
+  | "color.button.secondary.text"
   | "color.success.default"
   | "color.success.text"
   | "color.success.subtle"
@@ -141,6 +150,7 @@ export declare const tokens: {
     readonly brand: {
       readonly orange: "#E15C12";
       readonly "orange-dark": "#C04E0F";
+      readonly "orange-darker": "#A3430D";
       readonly "orange-light": "#F4A261";
       readonly logo: "#E7591C";
     };
@@ -219,6 +229,20 @@ export declare const tokens: {
     readonly nav: {
       readonly text: "#14171C";
       readonly active: "#E15C12";
+    };
+    readonly button: {
+      readonly primary: {
+        readonly background: "#C04E0F";
+        readonly hover: "#A3430D";
+        readonly text: "#FFFFFF";
+      };
+      readonly secondary: {
+        readonly background: "#FFFFFF";
+        readonly hover: "#F5F6F8";
+        readonly border: "#D5DAE1";
+        readonly "border-hover": "#C04E0F";
+        readonly text: "#14171C";
+      };
     };
     readonly success: {
       readonly default: "#16A34A";

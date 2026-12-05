@@ -7,6 +7,7 @@
     "brand": {
       "orange": { "$value": "#E15C12", "$description": "Orange CFDT des interfaces (en-têtes, boutons, accents)." },
       "orange-dark": { "$value": "#C04E0F", "$description": "Orange foncé : survol, texte orange sur fond blanc (contraste AA)." },
+      "orange-darker": { "$value": "#A3430D", "$description": "Orange très foncé : survol d'un bouton orange foncé." },
       "orange-light": { "$value": "#F4A261", "$description": "Orange clair : fonds d'accent, graphiques." },
       "logo": { "$value": "#E7591C", "$description": "Orange exact du logo (favicon des deux apps). Réservé au logo." }
     },

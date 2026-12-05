@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.1.0 : CommonJS. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.2.0 : CommonJS. Fichier généré par build/build.mjs, ne pas modifier.
 'use strict';
 const CSS_PREFIX = '--charte-';
 
@@ -55,12 +55,13 @@ function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const version = "1.1.0";
+const version = "1.2.0";
 const flat = Object.freeze({
   "color.white": "#FFFFFF",
   "color.black": "#000000",
   "color.brand.orange": "#E15C12",
   "color.brand.orange-dark": "#C04E0F",
+  "color.brand.orange-darker": "#A3430D",
   "color.brand.orange-light": "#F4A261",
   "color.brand.logo": "#E7591C",
   "color.neutral.50": "#F5F6F8",
@@ -115,6 +116,14 @@ const flat = Object.freeze({
   "color.focus": "#1F4FB0",
   "color.nav.text": "#14171C",
   "color.nav.active": "#E15C12",
+  "color.button.primary.background": "#C04E0F",
+  "color.button.primary.hover": "#A3430D",
+  "color.button.primary.text": "#FFFFFF",
+  "color.button.secondary.background": "#FFFFFF",
+  "color.button.secondary.hover": "#F5F6F8",
+  "color.button.secondary.border": "#D5DAE1",
+  "color.button.secondary.border-hover": "#C04E0F",
+  "color.button.secondary.text": "#14171C",
   "color.success.default": "#16A34A",
   "color.success.text": "#2E7D62",
   "color.success.subtle": "#E7F3EE",
@@ -183,6 +192,7 @@ const tokens = {
     "brand": {
       "orange": "#E15C12",
       "orange-dark": "#C04E0F",
+      "orange-darker": "#A3430D",
       "orange-light": "#F4A261",
       "logo": "#E7591C"
     },
@@ -261,6 +271,20 @@ const tokens = {
     "nav": {
       "text": "#14171C",
       "active": "#E15C12"
+    },
+    "button": {
+      "primary": {
+        "background": "#C04E0F",
+        "hover": "#A3430D",
+        "text": "#FFFFFF"
+      },
+      "secondary": {
+        "background": "#FFFFFF",
+        "hover": "#F5F6F8",
+        "border": "#D5DAE1",
+        "border-hover": "#C04E0F",
+        "text": "#14171C"
+      }
     },
     "success": {
       "default": "#16A34A",
@@ -366,7 +390,7 @@ const tokens = {
 };
 const office = {
   "name": "Charte KSA Syndic",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
@@ -386,6 +410,7 @@ const office = {
     "color.black": "000000",
     "color.brand.orange": "E15C12",
     "color.brand.orange-dark": "C04E0F",
+    "color.brand.orange-darker": "A3430D",
     "color.brand.orange-light": "F4A261",
     "color.brand.logo": "E7591C",
     "color.neutral.50": "F5F6F8",
@@ -440,6 +465,14 @@ const office = {
     "color.focus": "1F4FB0",
     "color.nav.text": "14171C",
     "color.nav.active": "E15C12",
+    "color.button.primary.background": "C04E0F",
+    "color.button.primary.hover": "A3430D",
+    "color.button.primary.text": "FFFFFF",
+    "color.button.secondary.background": "FFFFFF",
+    "color.button.secondary.hover": "F5F6F8",
+    "color.button.secondary.border": "D5DAE1",
+    "color.button.secondary.border-hover": "C04E0F",
+    "color.button.secondary.text": "14171C",
     "color.success.default": "16A34A",
     "color.success.text": "2E7D62",
     "color.success.subtle": "E7F3EE",
@@ -480,6 +513,11 @@ const office = {
       192,
       78,
       15
+    ],
+    "color.brand.orange-darker": [
+      163,
+      67,
+      13
     ],
     "color.brand.orange-light": [
       244,
@@ -750,6 +788,46 @@ const office = {
       225,
       92,
       18
+    ],
+    "color.button.primary.background": [
+      192,
+      78,
+      15
+    ],
+    "color.button.primary.hover": [
+      163,
+      67,
+      13
+    ],
+    "color.button.primary.text": [
+      255,
+      255,
+      255
+    ],
+    "color.button.secondary.background": [
+      255,
+      255,
+      255
+    ],
+    "color.button.secondary.hover": [
+      245,
+      246,
+      248
+    ],
+    "color.button.secondary.border": [
+      213,
+      218,
+      225
+    ],
+    "color.button.secondary.border-hover": [
+      192,
+      78,
+      15
+    ],
+    "color.button.secondary.text": [
+      20,
+      23,
+      28
     ],
     "color.success.default": [
       22,

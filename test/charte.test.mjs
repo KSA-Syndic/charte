@@ -51,6 +51,12 @@ test('contrastes WCAG AA sur fond blanc', () => {
   // Menus : texte lisible, trait de la rubrique en cours visible (élément graphique, 3:1).
   assert.ok(esm.contrast(esm.get('color.nav.text'), bg) >= 4.5);
   assert.ok(esm.contrast(esm.get('color.nav.active'), bg) >= 3);
+  // Boutons : texte lisible au repos et au survol, contour du secondaire visible au survol.
+  for (const fond of ['color.button.primary.background', 'color.button.primary.hover'])
+    assert.ok(esm.contrast(esm.get('color.button.primary.text'), esm.get(fond)) >= 4.5, fond);
+  for (const fond of ['color.button.secondary.background', 'color.button.secondary.hover'])
+    assert.ok(esm.contrast(esm.get('color.button.secondary.text'), esm.get(fond)) >= 4.5, fond);
+  assert.ok(esm.contrast(esm.get('color.button.secondary.border-hover'), bg) >= 3);
 });
 
 test('la couche interactifs reproduit exactement les valeurs actuelles du site', () => {
@@ -61,8 +67,10 @@ test('la couche interactifs reproduit exactement les valeurs actuelles du site',
 test('la couche simulateur garde l\'orange et les couleurs d\'état', () => {
   const sim = ecarts().find((e) => e.key === 'simulateur');
   const inchangees = ['--color-primary', '--color-primary-dark', '--color-primary-bg', '--color-link', '--color-success',
-    '--color-warning', '--color-danger', '--border-radius', '--modal-shadow', '--transition-fast'];
+    '--color-warning', '--color-danger', '--modal-shadow', '--transition-fast'];
   for (const n of inchangees) assert.equal(sim.rows.find((r) => r.name === n).changed, false, n);
+  // 1.2.0 : blocs, champs et boutons arrondis (radius.sm) au lieu des angles droits
+  assert.equal(sim.rows.find((r) => r.name === '--border-radius').changed, true);
 });
 
 test('thème Office : couleurs opaques et XML complet', async () => {

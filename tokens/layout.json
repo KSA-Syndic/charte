@@ -10,9 +10,9 @@
   },
   "radius": {
     "$type": "dimension",
-    "none": { "$value": { "value": 0, "unit": "px" }, "$description": "Blocs et champs du simulateur (angles droits)." },
-    "sm": { "$value": { "value": 6, "unit": "px" } },
-    "md": { "$value": { "value": 8, "unit": "px" }, "$description": "Fenêtres modales." },
+    "none": { "$value": { "value": 0, "unit": "px" }, "$description": "Aucun arrondi (cas particuliers)." },
+    "sm": { "$value": { "value": 6, "unit": "px" }, "$description": "Blocs, champs et boutons du simulateur." },
+    "md": { "$value": { "value": 8, "unit": "px" }, "$description": "Boutons, encadrés, fenêtres modales." },
     "lg": { "$value": { "value": 10, "unit": "px" }, "$description": "Cartes et bulles des pages interactives." },
     "pill": { "$value": { "value": 999, "unit": "px" }, "$description": "Badges." }
   },

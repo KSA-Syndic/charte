@@ -1,4 +1,4 @@
-/* @ksa-syndic/charte 1.1.0 : compatibilité Simulateur CCNM (Classification_simulateur). Fichier généré par build/build.mjs, ne pas modifier.
+/* @ksa-syndic/charte 1.2.0 : compatibilité Simulateur CCNM (Classification_simulateur). Fichier généré par build/build.mjs, ne pas modifier.
    Garde les noms de variables de l'app (src/assets/styles/variables.css) et les fait pointer vers la charte.
    À charger après les styles de l'app. Écarts avec les valeurs d'avant : docs/ecarts.md */
 :root {
@@ -30,7 +30,7 @@
   --color-danger: var(--charte-color-danger, #DC2626);
   --color-error: var(--charte-color-danger, #DC2626);
   --color-info: var(--charte-color-primary, #E15C12);
-  --border-radius: var(--charte-radius-none, 0);
+  --border-radius: var(--charte-radius-sm, 6px);
   --radius-md: var(--charte-radius-md, 8px);
   --modal-radius: var(--charte-radius-md, 8px);
   --modal-border-width: var(--charte-border-width, 1px);

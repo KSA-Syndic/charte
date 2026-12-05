@@ -1,4 +1,4 @@
-/* @ksa-syndic/charte 1.1.0 : styles de base facultatifs (police, couleurs, liens, focus). Fichier généré par build/build.mjs, ne pas modifier. */
+/* @ksa-syndic/charte 1.2.0 : styles de base facultatifs (police, couleurs, liens, focus). Fichier généré par build/build.mjs, ne pas modifier. */
 /* À charger après charte.css. Pour une page neuve ; inutile dans une app qui a déjà ses styles. */
 
 *, *::before, *::after { box-sizing: border-box; }

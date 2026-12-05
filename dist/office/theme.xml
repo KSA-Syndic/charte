@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<!-- @ksa-syndic/charte 1.1.0 : thème Office (DrawingML), à placer en ppt/theme/theme1.xml ou word/theme/theme1.xml. Fichier généré par build/build.mjs, ne pas modifier. -->
+<!-- @ksa-syndic/charte 1.2.0 : thème Office (DrawingML), à placer en ppt/theme/theme1.xml ou word/theme/theme1.xml. Fichier généré par build/build.mjs, ne pas modifier. -->
 <a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Charte KSA Syndic">
   <a:themeElements>
     <a:clrScheme name="Charte KSA Syndic">

@@ -36,6 +36,21 @@
       "text": { "$value": "{color.neutral.900}", "$description": "Liens d'une barre de menu (en-tête, pied de page) : couleur du texte, pas le bleu des liens du texte courant." },
       "active": { "$value": "{color.brand.orange}", "$description": "Trait sous la rubrique en cours et survol d'un lien de menu (élément graphique : contraste 3:1)." }
     },
+    "button": {
+      "$description": "Boutons (liens ou <button>) : hauteur size.target, rayon radius.md, texte en gras moyen. Un seul bouton principal par bloc, les autres en secondaire.",
+      "primary": {
+        "background": { "$value": "{color.brand.orange-dark}", "$description": "Bouton principal (action à faire : contacter, rechercher, ouvrir)." },
+        "hover": { "$value": "{color.brand.orange-darker}" },
+        "text": { "$value": "{color.white}" }
+      },
+      "secondary": {
+        "background": { "$value": "{color.white}", "$description": "Bouton secondaire (autres actions, boutons dans le texte)." },
+        "hover": { "$value": "{color.neutral.50}" },
+        "border": { "$value": "{color.neutral.300}" },
+        "border-hover": { "$value": "{color.brand.orange-dark}" },
+        "text": { "$value": "{color.neutral.900}" }
+      }
+    },
     "success": {
       "default": { "$value": "{color.green.600}" },
       "text": { "$value": "{color.green.700}" },

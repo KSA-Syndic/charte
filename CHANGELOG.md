@@ -1,5 +1,14 @@
 # Journal des versions
 
+## 1.2.0 (2026-12-05)
+
+- Boutons : `color.button.primary.*` (fond, survol, texte) et `color.button.secondary.*` (fond,
+  survol, contour, contour au survol, texte), avec la nouvelle primitive `color.brand.orange-darker`
+  pour le survol. Contrastes vérifiés par les tests.
+- Arrondis : le simulateur passe de l'angle droit à `radius.sm` (6 px) pour ses blocs, champs et
+  boutons (`--border-radius` de la couche simulateur), et la couche hugo-book reprend `radius.md`
+  (8 px) au lieu des 0,25rem du thème.
+
 ## 1.1.0 (2026-12-05)
 
 - Tokens de menu : `color.nav.text` (liens d'une barre de menu, couleur du texte et non le bleu des

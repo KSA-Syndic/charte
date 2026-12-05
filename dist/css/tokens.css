@@ -1,9 +1,10 @@
-/* @ksa-syndic/charte 1.1.0 : variables CSS de la charte. Fichier généré par build/build.mjs, ne pas modifier. */
+/* @ksa-syndic/charte 1.2.0 : variables CSS de la charte. Fichier généré par build/build.mjs, ne pas modifier. */
 :root {
   --charte-color-white: #FFFFFF;
   --charte-color-black: #000000;
   --charte-color-brand-orange: #E15C12;
   --charte-color-brand-orange-dark: #C04E0F;
+  --charte-color-brand-orange-darker: #A3430D;
   --charte-color-brand-orange-light: #F4A261;
   --charte-color-brand-logo: #E7591C;
   --charte-color-neutral-50: #F5F6F8;
@@ -58,6 +59,14 @@
   --charte-color-focus: var(--charte-color-blue-700);
   --charte-color-nav-text: var(--charte-color-neutral-900);
   --charte-color-nav-active: var(--charte-color-brand-orange);
+  --charte-color-button-primary-background: var(--charte-color-brand-orange-dark);
+  --charte-color-button-primary-hover: var(--charte-color-brand-orange-darker);
+  --charte-color-button-primary-text: var(--charte-color-white);
+  --charte-color-button-secondary-background: var(--charte-color-white);
+  --charte-color-button-secondary-hover: var(--charte-color-neutral-50);
+  --charte-color-button-secondary-border: var(--charte-color-neutral-300);
+  --charte-color-button-secondary-border-hover: var(--charte-color-brand-orange-dark);
+  --charte-color-button-secondary-text: var(--charte-color-neutral-900);
   --charte-color-success: var(--charte-color-green-600);
   --charte-color-success-text: var(--charte-color-green-700);
   --charte-color-success-subtle: var(--charte-color-green-100);

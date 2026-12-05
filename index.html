@@ -99,7 +99,7 @@
         });
       }
       document.getElementById('version').textContent = C.version;
-      pastilles(document.getElementById('semantiques'), grouper(['text', 'background', 'border', 'primary', 'link', 'nav', 'focus', 'success', 'warning', 'danger', 'info', 'overlay']));
+      pastilles(document.getElementById('semantiques'), grouper(['text', 'background', 'border', 'primary', 'link', 'nav', 'button', 'focus', 'success', 'warning', 'danger', 'info', 'overlay']));
       pastilles(document.getElementById('primitives'), grouper(['brand', 'neutral', 'blue', 'green', 'yellow', 'red', 'alpha', 'white', 'black']));
       C.chart.forEach(function (c, i) { document.getElementById('graphiques').appendChild(el('span', { style: 'background:' + c, title: 'color.chart.' + (i + 1) + ' ' + c })); });
 
