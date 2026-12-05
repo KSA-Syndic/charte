@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 1.2.1 (2026-12-06)
+
+- Retour aux angles droits : le simulateur garde `radius.none` et la couche hugo-book ne touche plus
+  à l'arrondi du thème (les arrondis de 1.2.0 sont annulés).
+- Nouveau token `radius.button` (angles droits) : les boutons de `color.button.*` sont carrés.
+
 ## 1.2.0 (2026-12-05)
 
 - Boutons : `color.button.primary.*` (fond, survol, texte) et `color.button.secondary.*` (fond,

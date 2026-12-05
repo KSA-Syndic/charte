@@ -48,8 +48,8 @@ Règles d'accessibilité vérifiées par les tests (WCAG AA sur fond blanc) :
 - exception, les menus : liens couleur du texte (`color.nav.text`), rubrique en cours soulignée en
   orange (`color.nav.active`).
 
-Boutons (`color.button.*`) : deux variantes, sur une hauteur de `size.target` (44 px) et un rayon
-`radius.md`. Le principal (fond orange foncé, texte blanc) sert à l'action à faire dans un bloc ; les
+Boutons (`color.button.*`) : deux variantes, sur une hauteur de `size.target` (44 px), à angles
+droits (`radius.button`). Le principal (fond orange foncé, texte blanc) sert à l'action à faire dans un bloc ; les
 autres boutons sont secondaires (fond blanc, contour gris, contour orange au survol). Pas de bouton
 bleu : le bleu reste aux liens du texte.
 

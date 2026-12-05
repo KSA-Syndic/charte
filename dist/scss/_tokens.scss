@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.2.0 : variables SCSS. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.2.1 : variables SCSS. Fichier généré par build/build.mjs, ne pas modifier.
 $charte-color-white: #FFFFFF !default;
 $charte-color-black: #000000 !default;
 $charte-color-brand-orange: #E15C12 !default;
@@ -96,6 +96,7 @@ $charte-radius-sm: 6px !default;
 $charte-radius-md: 8px !default;
 $charte-radius-lg: 10px !default;
 $charte-radius-pill: 999px !default;
+$charte-radius-button: 0 !default;
 $charte-border-width: 1px !default;
 $charte-border-width-strong: 2px !default;
 $charte-shadow-modal: 0 8px 32px rgba(0, 0, 0, 0.18) !default;
@@ -225,6 +226,7 @@ $charte-tokens: (
   "radius.md": $charte-radius-md,
   "radius.lg": $charte-radius-lg,
   "radius.pill": $charte-radius-pill,
+  "radius.button": $charte-radius-button,
   "border.width.default": $charte-border-width,
   "border.width.strong": $charte-border-width-strong,
   "shadow.modal": $charte-shadow-modal,

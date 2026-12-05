@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.2.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.2.1 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
 export type TokenPath =
   | "color.white"
   | "color.black"
@@ -97,6 +97,7 @@ export type TokenPath =
   | "radius.md"
   | "radius.lg"
   | "radius.pill"
+  | "radius.button"
   | "border.width.default"
   | "border.width.strong"
   | "shadow.modal"
@@ -290,6 +291,7 @@ export declare const tokens: {
     readonly md: "8px";
     readonly lg: "10px";
     readonly pill: "999px";
+    readonly button: "0";
   };
   readonly border: {
     readonly width: {

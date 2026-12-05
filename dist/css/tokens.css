@@ -1,4 +1,4 @@
-/* @ksa-syndic/charte 1.2.0 : variables CSS de la charte. Fichier généré par build/build.mjs, ne pas modifier. */
+/* @ksa-syndic/charte 1.2.1 : variables CSS de la charte. Fichier généré par build/build.mjs, ne pas modifier. */
 :root {
   --charte-color-white: #FFFFFF;
   --charte-color-black: #000000;
@@ -97,6 +97,7 @@
   --charte-radius-md: 8px;
   --charte-radius-lg: 10px;
   --charte-radius-pill: 999px;
+  --charte-radius-button: var(--charte-radius-none);
   --charte-border-width: 1px;
   --charte-border-width-strong: 2px;
   --charte-shadow-modal: 0 8px 32px rgba(0, 0, 0, 0.18);

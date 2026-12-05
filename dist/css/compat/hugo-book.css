@@ -1,4 +1,4 @@
-/* @ksa-syndic/charte 1.2.0 : compatibilité Site cfdt-kuhn (thème hugo-book, mode clair). Fichier généré par build/build.mjs, ne pas modifier.
+/* @ksa-syndic/charte 1.2.1 : compatibilité Site cfdt-kuhn (thème hugo-book, mode clair). Fichier généré par build/build.mjs, ne pas modifier.
    Garde les noms de variables de l'app (themes/hugo-book/assets/_defaults.scss) et les fait pointer vers la charte.
    À charger après les styles de l'app. Écarts avec les valeurs d'avant : docs/ecarts.md */
 :root {
@@ -27,5 +27,4 @@
   --color-accent-caution-tint: var(--charte-color-danger-subtle, #FBE9EB);
   --color-accent-danger: var(--charte-color-danger, #DC2626);
   --color-accent-danger-tint: var(--charte-color-danger-subtle, #FBE9EB);
-  --border-radius: var(--charte-radius-md, 8px);
 }

@@ -67,10 +67,8 @@ test('la couche interactifs reproduit exactement les valeurs actuelles du site',
 test('la couche simulateur garde l\'orange et les couleurs d\'état', () => {
   const sim = ecarts().find((e) => e.key === 'simulateur');
   const inchangees = ['--color-primary', '--color-primary-dark', '--color-primary-bg', '--color-link', '--color-success',
-    '--color-warning', '--color-danger', '--modal-shadow', '--transition-fast'];
+    '--color-warning', '--color-danger', '--border-radius', '--modal-shadow', '--transition-fast'];
   for (const n of inchangees) assert.equal(sim.rows.find((r) => r.name === n).changed, false, n);
-  // 1.2.0 : blocs, champs et boutons arrondis (radius.sm) au lieu des angles droits
-  assert.equal(sim.rows.find((r) => r.name === '--border-radius').changed, true);
 });
 
 test('thème Office : couleurs opaques et XML complet', async () => {

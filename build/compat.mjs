@@ -35,7 +35,7 @@ export const COMPAT = {
       ['--color-danger', 'color.danger.default', '#dc2626'],
       ['--color-error', 'color.danger.default', null],
       ['--color-info', 'color.primary.default', '#e15c12'],
-      ['--border-radius', 'radius.sm', '0px'],
+      ['--border-radius', 'radius.none', '0px'],
       ['--radius-md', 'radius.md', '8px'],
       ['--modal-radius', 'radius.md', '8px'],
       ['--modal-border-width', 'border.width.default', '1px'],
@@ -82,7 +82,6 @@ export const COMPAT = {
       ['--color-accent-caution-tint', 'color.danger.subtle', 'rgba(216, 71, 71, 0.1)'],
       ['--color-accent-danger', 'color.danger.default', '#d84747'],
       ['--color-accent-danger-tint', 'color.danger.subtle', 'rgba(216, 71, 71, 0.1)'],
-      ['--border-radius', 'radius.md', '0.25rem'],
     ],
   },
 

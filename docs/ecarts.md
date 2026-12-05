@@ -1,11 +1,11 @@
 # Écarts entre les apps et la charte
 
-Généré par `npm run build` (version 1.2.0). Pour chaque couche de compatibilité, la valeur que l'app
+Généré par `npm run build` (version 1.2.1). Pour chaque couche de compatibilité, la valeur que l'app
 utilisait avant et celle que la charte lui donne. « nouvelle » : variable utilisée par l'app mais jamais définie.
 
 ## Simulateur CCNM (Classification_simulateur)
 
-Fichier : `dist/css/compat/simulateur.css`. 14 valeur(s) modifiée(s) sur 43.
+Fichier : `dist/css/compat/simulateur.css`. 13 valeur(s) modifiée(s) sur 43.
 
 | Variable | Token | Avant | Charte | |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ Fichier : `dist/css/compat/simulateur.css`. 14 valeur(s) modifiée(s) sur 43.
 | `--color-danger` | `color.danger.default` | `#dc2626` | `#DC2626` | identique |
 | `--color-error` | `color.danger.default` |  | `#DC2626` | nouvelle |
 | `--color-info` | `color.primary.default` | `#e15c12` | `#E15C12` | identique |
-| `--border-radius` | `radius.sm` | `0px` | `6px` | modifiée |
+| `--border-radius` | `radius.none` | `0px` | `0` | identique |
 | `--radius-md` | `radius.md` | `8px` | `8px` | identique |
 | `--modal-radius` | `radius.md` | `8px` | `8px` | identique |
 | `--modal-border-width` | `border.width.default` | `1px` | `1px` | identique |
@@ -55,7 +55,7 @@ Fichier : `dist/css/compat/simulateur.css`. 14 valeur(s) modifiée(s) sur 43.
 
 ## Site cfdt-kuhn (thème hugo-book, mode clair)
 
-Fichier : `dist/css/compat/hugo-book.css`. 25 valeur(s) modifiée(s) sur 26.
+Fichier : `dist/css/compat/hugo-book.css`. 24 valeur(s) modifiée(s) sur 25.
 
 | Variable | Token | Avant | Charte | |
 |---|---|---|---|---|
@@ -84,7 +84,6 @@ Fichier : `dist/css/compat/hugo-book.css`. 25 valeur(s) modifiée(s) sur 26.
 | `--color-accent-caution-tint` | `color.danger.subtle` | `rgba(216, 71, 71, 0.1)` | `#FBE9EB` | modifiée |
 | `--color-accent-danger` | `color.danger.default` | `#d84747` | `#DC2626` | modifiée |
 | `--color-accent-danger-tint` | `color.danger.subtle` | `rgba(216, 71, 71, 0.1)` | `#FBE9EB` | modifiée |
-| `--border-radius` | `radius.md` | `0.25rem` | `8px` | modifiée |
 
 ## Pages interactives du site (static/interactifs/_commun/base.css)
 

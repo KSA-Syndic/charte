@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.2.0 : CommonJS. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.2.1 : CommonJS. Fichier généré par build/build.mjs, ne pas modifier.
 'use strict';
 const CSS_PREFIX = '--charte-';
 
@@ -55,7 +55,7 @@ function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const version = "1.2.0";
+const version = "1.2.1";
 const flat = Object.freeze({
   "color.white": "#FFFFFF",
   "color.black": "#000000",
@@ -154,6 +154,7 @@ const flat = Object.freeze({
   "radius.md": "8px",
   "radius.lg": "10px",
   "radius.pill": "999px",
+  "radius.button": "0",
   "border.width.default": "1px",
   "border.width.strong": "2px",
   "shadow.modal": "0 8px 32px rgba(0, 0, 0, 0.18)",
@@ -331,7 +332,8 @@ const tokens = {
     "sm": "6px",
     "md": "8px",
     "lg": "10px",
-    "pill": "999px"
+    "pill": "999px",
+    "button": "0"
   },
   "border": {
     "width": {
@@ -390,7 +392,7 @@ const tokens = {
 };
 const office = {
   "name": "Charte KSA Syndic",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
