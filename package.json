@@ -1,6 +1,6 @@
 {
   "name": "@ksa-syndic/charte",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "description": "Charte graphique commune des outils de la section syndicale (site cfdt-kuhn, simulateur CCNM) : design tokens livrés en CSS, SCSS, JS, JSON et thème Office.",
   "type": "module",
   "main": "./dist/index.cjs",

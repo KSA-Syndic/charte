@@ -1,5 +1,14 @@
 # Journal des versions
 
+## 1.4.0 (2026-12-06)
+
+- Liens typés : nouvelles classes `charte-lien--pdf` (PDF à lire), `charte-lien--telecharger`
+  (téléchargement) et `charte-lien--externe` (autre site, nouvel onglet), avec la précision
+  `charte-lien__meta` (« PDF, p. 59 »). Icônes en masques CSS, orange dans le texte, couleur du texte
+  dans un bouton. Nouveaux tokens `color.link.icon`, `color.link.meta`, `link.icon-size`,
+  `link.icon-gap`, `link.meta-size`.
+- Liste de documents : classes `charte-documents`, `charte-document` (format, titre, précision).
+
 ## 1.3.1 (2026-12-06)
 
 - Cartes : abandon de l'ombre pleine décalée et du soulèvement en diagonale de la 1.3.0, peu lisibles.

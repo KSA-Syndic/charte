@@ -51,6 +51,9 @@ test('contrastes WCAG AA sur fond blanc', () => {
   // Menus : texte lisible, trait de la rubrique en cours visible (élément graphique, 3:1).
   assert.ok(esm.contrast(esm.get('color.nav.text'), bg) >= 4.5);
   assert.ok(esm.contrast(esm.get('color.nav.active'), bg) >= 3);
+  // Liens typés : icône orange (élément graphique), précision grise lisible.
+  assert.ok(esm.contrast(esm.get('color.link.icon'), bg) >= 3);
+  assert.ok(esm.contrast(esm.get('color.link.meta'), bg) >= 4.5);
   // Boutons : le principal est sur l'orange officiel (choix de la section, comme cfdt.fr) : 3:1 au
   // repos (AA pour du texte gras ou grand), 4,5:1 au survol ; contour du secondaire visible au survol.
   assert.ok(esm.contrast(esm.get('color.button.primary.text'), esm.get('color.button.primary.background')) >= 3);
@@ -74,7 +77,7 @@ test('orange officiel CFDT et composants', async () => {
   const css = await readFile(dist('css/composants.css'), 'utf8');
   const tokensCss = await readFile(dist('css/tokens.css'), 'utf8');
   for (const [, ref] of css.matchAll(/var\((--charte-[\w-]+)\)/g))
-    if (!ref.startsWith('--charte-carte-')) assert.ok(tokensCss.includes(`${ref}:`), ref);
+    if (!/^--charte-(carte|lien)-/.test(ref)) assert.ok(tokensCss.includes(`${ref}:`), ref);
 });
 
 test('la couche interactifs reproduit exactement les valeurs actuelles du site', () => {

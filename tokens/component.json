@@ -1,5 +1,5 @@
 {
-  "$description": "Mesures des composants communs (boutons, encadrés, cartes). Les couleurs sont dans semantic.json (color.button.*, color.card.*, couleurs d'état), les arrondis dans layout.json (radius.button, radius.card, radius.hint).",
+  "$description": "Mesures des composants communs (boutons, encadrés, cartes, liens typés). Les couleurs sont dans semantic.json (color.button.*, color.card.*, couleurs d'état), les arrondis dans layout.json (radius.button, radius.card, radius.hint).",
   "button": {
     "$type": "dimension",
     "height": { "$value": "{size.target}", "$description": "Hauteur minimale d'un bouton (cible tactile)." },
@@ -22,5 +22,12 @@
     "gap": { "$value": "{space.md}", "$description": "Écart entre deux cartes d'une grille." },
     "offset": { "$value": { "value": 0, "unit": "px" }, "$description": "Obsolète depuis la 1.3.1 (plus d'ombre décalée) : vaut 0, ne plus l'utiliser." },
     "lift": { "$value": { "value": 2, "unit": "px" }, "$description": "Une carte cliquable monte d'autant au survol (translateY)." }
+  },
+  "link": {
+    "$type": "dimension",
+    "$description": "Liens typés (PDF à lire, téléchargement, lien externe) : icône et précision en gris. Couleurs dans semantic.json (color.link.icon, color.link.meta).",
+    "icon-size": { "$value": { "value": 1, "unit": "em" }, "$description": "Taille de l'icône, relative au texte du lien." },
+    "icon-gap": { "$value": { "value": 0.3, "unit": "em" }, "$description": "Écart entre l'icône et le texte." },
+    "meta-size": { "$value": { "value": 0.8, "unit": "em" }, "$description": "Taille de la précision en gris (« PDF, p. 59 »)." }
   }
 }

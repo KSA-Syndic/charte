@@ -25,6 +25,7 @@
     .boite { width: 5rem; height: 3.5rem; background: var(--charte-color-background-subtle); border: var(--charte-border-width) solid var(--charte-color-border); }
     .serie { display: flex; height: 2.5rem; border-radius: var(--charte-radius-md); overflow: hidden; }
     .serie span { flex: 1; }
+    .visuellement-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     pre { background: var(--charte-color-background-inverse); color: var(--charte-color-text-inverse); padding: var(--charte-space-md); border-radius: var(--charte-radius-md); overflow: auto; font-size: var(--charte-font-size-sm); }
   </style>
 </head>
@@ -83,6 +84,24 @@
       <a class="charte-carte charte-carte--petrole" href="#"><p class="charte-carte__titre">Lire les comptes</p><span class="charte-carte__lien">Voir la page →</span></a>
       <div class="charte-carte"><p class="charte-carte__titre">Carte blanche</p><p style="margin:0">Pour un bloc de contenu, un résultat, un formulaire.</p></div>
     </div>
+
+    <h3>Liens typés</h3>
+    <p>Une marque par type de lien. Le lien interne n'en a pas : <a href="#">la fiche Droit de grève</a>.</p>
+    <p>PDF à lire dans la visionneuse : <a class="charte-lien--pdf" href="#">Référentiel de cotation<span class="charte-lien__meta">PDF, p. 59</span></a>.</p>
+    <p>Téléchargement : <a class="charte-lien--telecharger" href="#" download>Convention collective 2026<span class="charte-lien__meta">PDF, 1,9 Mo</span></a>.</p>
+    <p>Lien externe : le site de la <a class="charte-lien--externe" href="#" target="_blank" rel="noopener">CFDT Grand Est<span class="visuellement-cache"> (nouvel onglet)</span></a>.</p>
+    <div class="charte-boutons">
+      <a class="charte-bouton charte-bouton--second charte-lien--pdf" href="#">Voir la convention<span class="charte-lien__meta">PDF</span></a>
+      <a class="charte-bouton charte-bouton--second charte-lien--telecharger" href="#" download>Télécharger la convention<span class="charte-lien__meta">1,9 Mo</span></a>
+      <a class="charte-bouton charte-bouton--second charte-lien--externe" href="#" target="_blank" rel="noopener">Site officiel de la convention</a>
+    </div>
+
+    <h3>Liste de documents</h3>
+    <ul class="charte-documents">
+      <li><a class="charte-document" href="#"><span class="charte-document__format">PDF</span><span class="charte-document__titre">Convention collective nationale de la métallurgie, 2026</span><span class="charte-document__meta">Texte complet</span></a></li>
+      <li><a class="charte-document" href="#"><span class="charte-document__format">PDF</span><span class="charte-document__titre">Barème des salaires minimums</span><span class="charte-document__meta">p. 162</span></a></li>
+      <li><a class="charte-document" href="#"><span class="charte-document__format">PDF</span><span class="charte-document__titre">Guide classification</span><span class="charte-document__meta">Tract</span></a></li>
+    </ul>
 
     <h2>Charger la charte</h2>
     <pre>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/KSA-Syndic/charte@1/dist/css/charte.css"&gt;

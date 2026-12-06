@@ -30,7 +30,9 @@
     },
     "link": {
       "default": { "$value": "{color.blue.700}", "$description": "Liens hypertextes (bleu, contraste AA)." },
-      "hover": { "$value": "{color.blue.800}" }
+      "hover": { "$value": "{color.blue.800}" },
+      "icon": { "$value": "{color.brand.orange}", "$description": "Icône d'un lien typé (PDF, téléchargement, lien externe) : élément graphique, contraste 3:1." },
+      "meta": { "$value": "{color.text.muted}", "$description": "Précision en gris après un lien typé (« PDF, p. 59 », « 1,9 Mo »)." }
     },
     "focus": { "$value": "{color.blue.700}", "$description": "Contour de focus clavier." },
     "nav": {

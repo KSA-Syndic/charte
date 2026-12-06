@@ -1,5 +1,6 @@
-/* @ksa-syndic/charte 1.3.1 : composants communs (boutons, encadrés, cartes). Fichier généré par build/build.mjs, ne pas modifier. */
-/* Composants communs, à charger après charte.css : boutons, encadrés, cartes, titre souligné.
+/* @ksa-syndic/charte 1.4.0 : composants communs (boutons, encadrés, cartes). Fichier généré par build/build.mjs, ne pas modifier. */
+/* Composants communs, à charger après charte.css : boutons, encadrés, cartes, titre souligné, liens
+   typés, liste de documents.
    Inspirés de cfdt.fr (boutons en pilule, cartes à angles droits, aplats de la charte CFDT), avec les règles de la charte : cibles de 44 px, contrastes AA, focus visible.
    Classes préfixées « charte- » : sans effet sur les styles existants d'une app. */
 
@@ -189,6 +190,129 @@ a.charte-carte:focus-visible {
   background: linear-gradient(var(--charte-color-primary), var(--charte-color-primary)) left bottom / 100% var(--charte-border-width-accent) no-repeat;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
+}
+
+/* ---------- Liens typés ---------- */
+/* Une marque par type de lien, toujours la même : PDF à lire (icône de page, avant le texte),
+   téléchargement (flèche vers le bas, avant), lien externe (flèche qui sort, après). Le lien
+   interne n'a pas de marque : c'est le cas courant. Précision facultative en gris après le texte :
+   <span class="charte-lien__meta">PDF, p. 59</span>. Un lien externe s'ouvre dans un nouvel onglet :
+   le dire aux lecteurs d'écran dans le lien (texte masqué « nouvel onglet »).
+   Les icônes sont des masques CSS : rien à charger ni à ajouter au HTML. Leur couleur suit
+   --charte-lien-icone (orange par défaut, couleur du texte dans un bouton). */
+
+.charte-lien--pdf { --charte-lien-masque: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z'/%3E%3Cpath d='M14 2v5h5M8 13h8M8 17h5'/%3E%3C/svg%3E"); }
+.charte-lien--telecharger { --charte-lien-masque: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M4 20h16'/%3E%3C/svg%3E"); }
+.charte-lien--externe { --charte-lien-masque: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5'/%3E%3C/svg%3E"); }
+
+.charte-lien--pdf::before,
+.charte-lien--telecharger::before,
+.charte-lien--externe::after {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: var(--charte-link-icon-size);
+  height: var(--charte-link-icon-size);
+  margin-right: var(--charte-link-icon-gap);
+  vertical-align: -0.14em;
+  background-color: var(--charte-lien-icone, var(--charte-color-link-icon));
+  -webkit-mask: var(--charte-lien-masque) center / contain no-repeat;
+  mask: var(--charte-lien-masque) center / contain no-repeat;
+}
+
+.charte-lien--externe::after {
+  width: 0.8em;
+  height: 0.8em;
+  margin: 0 0 0 var(--charte-link-icon-gap);
+  vertical-align: -0.05em;
+}
+
+/* inline-block : le soulignement du lien ne passe pas sous la précision */
+.charte-lien__meta {
+  display: inline-block;
+  margin-left: 0.35em;
+  color: var(--charte-color-link-meta);
+  font-size: var(--charte-link-meta-size);
+  font-weight: var(--charte-font-weight-regular);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Dans un bouton : icône et précision dans la couleur du texte, l'écart vient du bouton. */
+.charte-bouton.charte-lien--pdf,
+.charte-bouton.charte-lien--telecharger,
+.charte-bouton.charte-lien--externe { --charte-lien-icone: currentColor; }
+
+.charte-bouton.charte-lien--pdf::before,
+.charte-bouton.charte-lien--telecharger::before,
+.charte-bouton.charte-lien--externe::after { margin: 0; }
+
+.charte-bouton .charte-lien__meta { margin-left: 0; color: inherit; opacity: 0.75; }
+
+/* ---------- Liste de documents ---------- */
+/* Une ligne par document (page Documents, fin de partie) : format, titre, précision (page, type).
+   <ul class="charte-documents"><li><a class="charte-document" href="…">
+     <span class="charte-document__format">PDF</span><span class="charte-document__titre">…</span>
+     <span class="charte-document__meta">p. 59</span></a></li></ul> */
+
+.charte-documents {
+  display: grid;
+  gap: var(--charte-space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.charte-document {
+  display: flex;
+  align-items: center;
+  gap: var(--charte-space-md);
+  box-sizing: border-box;
+  min-height: var(--charte-size-target);
+  padding: var(--charte-space-sm) var(--charte-space-md);
+  border: var(--charte-border-width) solid var(--charte-color-card-border);
+  border-radius: var(--charte-radius-card);
+  background: var(--charte-color-card-background);
+  color: var(--charte-color-card-text);
+  text-decoration: none;
+  transition: border-color var(--charte-motion-duration-fast) var(--charte-motion-easing-standard);
+}
+
+a.charte-document:visited,
+a.charte-document:hover { color: var(--charte-color-card-text); text-decoration: none; }
+a.charte-document:hover { border-color: var(--charte-color-card-border-hover); }
+a.charte-document:hover .charte-document__titre { text-decoration: underline; }
+
+a.charte-document:focus-visible {
+  outline: var(--charte-border-width-strong) solid var(--charte-color-focus);
+  outline-offset: 2px;
+}
+
+.charte-document__format {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.75rem;
+  border: var(--charte-border-width) solid var(--charte-color-primary-border);
+  background: var(--charte-color-primary-tint);
+  color: var(--charte-color-primary-strong);
+  font-size: var(--charte-font-size-xs);
+  font-weight: var(--charte-font-weight-bold);
+  letter-spacing: 0.02em;
+}
+
+.charte-document__titre {
+  flex: 1;
+  color: var(--charte-color-link);
+  font-weight: var(--charte-font-weight-semibold);
+  line-height: var(--charte-font-line-height-tight);
+}
+
+.charte-document__meta {
+  color: var(--charte-color-link-meta);
+  font-size: var(--charte-font-size-sm);
+  white-space: nowrap;
 }
 
 @media (prefers-reduced-motion: reduce) {

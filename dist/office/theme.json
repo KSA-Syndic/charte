@@ -1,6 +1,6 @@
 {
   "name": "Charte KSA Syndic",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
@@ -90,6 +90,8 @@
     "color.primary.border": "F9D5C6",
     "color.link.default": "1F4FB0",
     "color.link.hover": "143D9A",
+    "color.link.icon": "E7591C",
+    "color.link.meta": "5B6370",
     "color.focus": "1F4FB0",
     "color.nav.text": "14171C",
     "color.nav.active": "E7591C",
@@ -506,6 +508,16 @@
       20,
       61,
       154
+    ],
+    "color.link.icon": [
+      231,
+      89,
+      28
+    ],
+    "color.link.meta": [
+      91,
+      99,
+      112
     ],
     "color.focus": [
       31,

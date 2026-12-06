@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.3.1 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.4.0 : types TypeScript. Fichier généré par build/build.mjs, ne pas modifier.
 export type TokenPath =
   | "color.white"
   | "color.black"
@@ -74,6 +74,8 @@ export type TokenPath =
   | "color.primary.border"
   | "color.link.default"
   | "color.link.hover"
+  | "color.link.icon"
+  | "color.link.meta"
   | "color.focus"
   | "color.nav.text"
   | "color.nav.active"
@@ -133,6 +135,9 @@ export type TokenPath =
   | "card.gap"
   | "card.offset"
   | "card.lift"
+  | "link.icon-size"
+  | "link.icon-gap"
+  | "link.meta-size"
   | "space.xs"
   | "space.sm"
   | "space.md"
@@ -297,6 +302,8 @@ export declare const tokens: {
     readonly link: {
       readonly default: "#1F4FB0";
       readonly hover: "#143D9A";
+      readonly icon: "#E7591C";
+      readonly meta: "#5B6370";
     };
     readonly focus: "#1F4FB0";
     readonly nav: {
@@ -395,6 +402,11 @@ export declare const tokens: {
     readonly gap: "1rem";
     readonly offset: "0";
     readonly lift: "2px";
+  };
+  readonly link: {
+    readonly "icon-size": "1em";
+    readonly "icon-gap": "0.3em";
+    readonly "meta-size": "0.8em";
   };
   readonly space: {
     readonly xs: "0.25rem";

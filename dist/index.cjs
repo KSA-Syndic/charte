@@ -1,4 +1,4 @@
-// @ksa-syndic/charte 1.3.1 : CommonJS. Fichier généré par build/build.mjs, ne pas modifier.
+// @ksa-syndic/charte 1.4.0 : CommonJS. Fichier généré par build/build.mjs, ne pas modifier.
 'use strict';
 const CSS_PREFIX = '--charte-';
 
@@ -55,7 +55,7 @@ function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const version = "1.3.1";
+const version = "1.4.0";
 const flat = Object.freeze({
   "color.white": "#FFFFFF",
   "color.black": "#000000",
@@ -131,6 +131,8 @@ const flat = Object.freeze({
   "color.primary.border": "rgba(231, 89, 28, 0.25)",
   "color.link.default": "#1F4FB0",
   "color.link.hover": "#143D9A",
+  "color.link.icon": "#E7591C",
+  "color.link.meta": "#5B6370",
   "color.focus": "#1F4FB0",
   "color.nav.text": "#14171C",
   "color.nav.active": "#E7591C",
@@ -190,6 +192,9 @@ const flat = Object.freeze({
   "card.gap": "1rem",
   "card.offset": "0",
   "card.lift": "2px",
+  "link.icon-size": "1em",
+  "link.icon-gap": "0.3em",
+  "link.meta-size": "0.8em",
   "space.xs": "0.25rem",
   "space.sm": "0.5rem",
   "space.md": "1rem",
@@ -338,7 +343,9 @@ const tokens = {
     },
     "link": {
       "default": "#1F4FB0",
-      "hover": "#143D9A"
+      "hover": "#143D9A",
+      "icon": "#E7591C",
+      "meta": "#5B6370"
     },
     "focus": "#1F4FB0",
     "nav": {
@@ -438,6 +445,11 @@ const tokens = {
     "offset": "0",
     "lift": "2px"
   },
+  "link": {
+    "icon-size": "1em",
+    "icon-gap": "0.3em",
+    "meta-size": "0.8em"
+  },
   "space": {
     "xs": "0.25rem",
     "sm": "0.5rem",
@@ -516,7 +528,7 @@ const tokens = {
 };
 const office = {
   "name": "Charte KSA Syndic",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "scheme": {
     "dk1": "14171C",
     "lt1": "FFFFFF",
@@ -606,6 +618,8 @@ const office = {
     "color.primary.border": "F9D5C6",
     "color.link.default": "1F4FB0",
     "color.link.hover": "143D9A",
+    "color.link.icon": "E7591C",
+    "color.link.meta": "5B6370",
     "color.focus": "1F4FB0",
     "color.nav.text": "14171C",
     "color.nav.active": "E7591C",
@@ -1022,6 +1036,16 @@ const office = {
       20,
       61,
       154
+    ],
+    "color.link.icon": [
+      231,
+      89,
+      28
+    ],
+    "color.link.meta": [
+      91,
+      99,
+      112
     ],
     "color.focus": [
       31,

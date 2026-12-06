@@ -14,7 +14,7 @@ dépendance les traduit dans chaque format utile :
 | Polices + variables | `dist/css/charte.css` | le plus simple à charger |
 | Polices seules | `dist/css/fonts.css` | Inter, Inter Tight, IBM Plex Mono (OFL) |
 | Styles de base | `dist/css/base.css` | une page neuve (facultatif) |
-| Composants | `dist/css/composants.css` | boutons, encadrés, cartes, titre souligné (classes `charte-*`) |
+| Composants | `dist/css/composants.css` | boutons, encadrés, cartes, titre souligné, liens typés, liste de documents (classes `charte-*`) |
 | Compatibilité | `dist/css/compat/*.css` | garder les noms de variables d'une app existante |
 | SCSS | `dist/scss/_tokens.scss` | Hugo Pipes, Sass |
 | JS (ESM, CJS, types) | `dist/index.js`, `index.cjs`, `index.d.ts` | Vue, Chart.js, jsPDF, Node |
@@ -33,7 +33,7 @@ Deux niveaux :
   `color.background.*`, `color.border.*`, `color.primary.*` (orange CFDT), `color.link.*`, `color.nav.*` (menus),
   `color.button.*` (boutons), `color.card.*` (cartes),
   `color.success|warning|danger|info.*`, `color.chart.1` à `6`, `font.*`, `space.*`, `radius.*`,
-  `shadow.*`, `motion.*`, `size.*`, et les mesures des composants `button.*`, `hint.*`, `card.*`.
+  `shadow.*`, `motion.*`, `size.*`, et les mesures des composants `button.*`, `hint.*`, `card.*`, `link.*`.
 
 Nom CSS : `--charte-` suivi du chemin avec des tirets, sans le `default` final.
 `color.text.default` devient `--charte-color-text`, `color.primary.strong` devient
@@ -76,6 +76,17 @@ Cartes (`color.card.*`, `card.*`) : angles droits (`radius.card`), à plat ; bla
 gris, ou en aplat pêche, orange, indigo, bordeaux ou pétrole. Une carte-lien monte de 2 px au survol
 (`card.lift`), avec une ombre douce (`shadow.card-hover`) et un contour orangé
 (`color.card.border-hover`).
+
+Liens typés (`color.link.icon`, `color.link.meta`, `link.*`) : une marque par type de lien, pour
+savoir avant de cliquer ce qui va se passer. PDF à lire (`charte-lien--pdf`) : icône de page orange
+avant le texte. Téléchargement (`charte-lien--telecharger`) : flèche vers le bas avant le texte.
+Lien externe (`charte-lien--externe`) : flèche qui sort du cadre après le texte, ouverture dans un
+nouvel onglet. Le lien interne n'a pas de marque. Une précision en gris peut suivre le texte
+(`charte-lien__meta` : « PDF, p. 59 », « 1,9 Mo »). Les mêmes classes s'ajoutent à un bouton, où
+l'icône prend la couleur du texte. Les icônes sont des masques CSS : rien à ajouter au HTML.
+
+Liste de documents (`charte-documents`, `charte-document`) : une ligne par document, avec son
+format (« PDF »), son titre et une précision (page, type), sur le modèle des cartes.
 
 ## Installer
 
